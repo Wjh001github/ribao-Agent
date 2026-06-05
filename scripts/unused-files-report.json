@@ -1,0 +1,14 @@
+{
+  "frontend": [
+    "日报前端\\src\\assets\\font_2298093_rnp72ifj3ba.css",
+    "日报前端\\src\\assets\\index.css",
+    "日报前端\\src\\theme\\common\\transition.scss",
+    "日报前端\\src\\theme\\mixins\\index.scss",
+    "日报前端\\src\\views\\visualizing\\demo1.vue",
+    "日报前端\\src\\views\\visualizing\\demo2.vue",
+    "日报前端\\src\\views\\visualizing\\mock\\demo1.ts",
+    "日报前端\\src\\views\\visualizing\\mock\\demo2.ts"
+  ],
+  "backendJava": [],
+  "backendRes": []
+}

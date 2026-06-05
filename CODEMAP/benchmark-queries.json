@@ -1,0 +1,26 @@
+{
+  "passRate": 0.95,
+  "description": "ribao daily-report monorepo — reference benchmark for CODEMAP navigation.",
+  "cases": [
+    { "id": 1, "name": "leave_approval", "queries": ["approveLeave", "请假审批", "审批请假"], "expected": ["EmployeeLeaveController", "EmployeeLeaveServiceImpl", "approval.vue"] },
+    { "id": 2, "name": "daily_report", "queries": ["dailyReport", "日报提交", "提交日报"], "expected": ["DailyReportController", "DailyReportServiceImpl"] },
+    { "id": 3, "name": "assistant_auth", "queries": ["X-Ribao-Assistant-Key", "助手鉴权", "assistant api key", "AssistantAuth"], "expected": ["AssistantAuth", "JwtTokenFilter"] },
+    { "id": 4, "name": "notification_read", "queries": ["markAsRead", "通知已读"], "expected": ["NotificationController"] },
+    { "id": 5, "name": "business_trip", "queries": ["businessTrip preview", "出差预览", "businessTrip"], "expected": ["AssistantBusinessTripController", "BusinessTripController"] },
+    { "id": 6, "name": "approval_page", "queries": ["approval.vue", "审批页面"], "expected": ["approval.vue"] },
+    { "id": 7, "name": "jwt_filter", "queries": ["JwtTokenFilter", "jwt 过滤"], "expected": ["JwtTokenFilter"] },
+    { "id": 8, "name": "login", "queries": ["doLogin", "登录接口"], "expected": ["LoginController"] },
+    { "id": 9, "name": "reimbursement", "queries": ["reimbursement", "报销"], "expected": ["reimbursement.vue"] },
+    { "id": 10, "name": "leave_dao", "queries": ["EmployeeLeaveDao", "请假 dao"], "expected": ["EmployeeLeaveDao"] },
+    { "id": 11, "name": "sentiment", "queries": ["sentimentAnalysis", "情感分析"], "expected": ["DailyReportController"] },
+    { "id": 12, "name": "assistant_notice", "queries": ["publishByAssistant", "助手发通知"], "expected": ["AssistantNoticeController"] },
+    { "id": 13, "name": "employee", "queries": ["EmployeeController", "员工信息"], "expected": ["EmployeeController"] },
+    { "id": 14, "name": "openclaw_chat", "queries": ["useOpenClawChat", "openclaw 聊天", "OpenClawChat"], "expected": ["useOpenClawChat", "OpenClawChat"] },
+    { "id": 15, "name": "security", "queries": ["SecurityConfig", "spring security"], "expected": ["SecurityConfig"] },
+    { "id": 16, "name": "history_page", "queries": ["history.vue", "我的日报"], "expected": ["history.vue"] },
+    { "id": 17, "name": "feedback", "queries": ["ProblemFeedback", "问题反馈"], "expected": ["ProblemFeedbackController"] },
+    { "id": 18, "name": "department", "queries": ["DepartmentController", "部门统计"], "expected": ["DepartmentController"] },
+    { "id": 19, "name": "frontend_router", "queries": ["route.ts", "前端路由"], "expected": ["router/route.ts", "route.ts"] },
+    { "id": 20, "name": "report_service", "queries": ["ReportService", "报表服务"], "expected": ["ReportServiceImpl", "ReportService"] }
+  ]
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.bisp.asiainfo.dao.EmployeeLeaveDao">
+
+    <resultMap id="EmployeeLeave" type="com.bisp.asiainfo.entity.EmployeeLeave">
+        <result property="name" column="name"/>
+        <result property="ntNumber" column="nt_number"/>
+        <result property="startDate" column="start_date"/>
+        <result property="endDate" column="end_date"/>
+    </resultMap>
+
+    <select id="getLeaveRecordsByNtNumberAndDateRange"  resultMap="EmployeeLeave">
+        SELECT * FROM employee_leave
+        <where>
+            <if test="ntNumber != null and ntNumber != ''">
+                AND nt_number = #{ntNumber}
+            </if>
+            <if test="name != null and name != ''">
+                AND name = #{name}
+            </if>
+            <if test="startDate != null and startDate != ''">
+                AND start_date &gt;= #{startDate}
+            </if>
+            <if test="endDate != null and endDate != ''">
+                AND end_date &lt;= #{endDate}
+            </if>
+        </where>
+        order by start_date
+    </select>
+</mapper>
+
+
+
+
+

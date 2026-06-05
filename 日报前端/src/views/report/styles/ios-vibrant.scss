@@ -1,0 +1,116 @@
+/* iOS 风格多彩管理页 — 供 report 子模块复用 */
+.ios-page {
+	--ios-grad: linear-gradient(135deg, #5e5ce6 0%, #bf5af2 35%, #ff375f 70%, #ff9f0a 100%);
+	--ios-grad-soft: linear-gradient(160deg, #f0f4ff 0%, #fce7f3 45%, #e0f2fe 100%);
+	--ios-glass: rgba(255, 255, 255, 0.78);
+	--ios-blur: blur(20px);
+	--ios-radius: 16px;
+	--ios-shadow: 0 8px 32px rgba(94, 92, 230, 0.15);
+	--ios-ink: #1c1c1e;
+	--ios-muted: #636366;
+}
+
+.ios-page .ios-hero {
+	border: none;
+	border-radius: var(--ios-radius);
+	background: var(--ios-grad-soft);
+	box-shadow: var(--ios-shadow);
+	margin-bottom: 16px;
+	overflow: hidden;
+	position: relative;
+}
+
+.ios-page .ios-hero::before {
+	content: '';
+	position: absolute;
+	top: -40%;
+	right: -10%;
+	width: 280px;
+	height: 280px;
+	background: radial-gradient(circle, rgba(191, 90, 242, 0.35) 0%, transparent 70%);
+	pointer-events: none;
+}
+
+.ios-page .ios-hero-title {
+	margin: 0 0 6px;
+	font-size: 24px;
+	font-weight: 700;
+	background: var(--ios-grad);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+	letter-spacing: -0.03em;
+}
+
+.ios-page .ios-hero-sub {
+	margin: 0;
+	font-size: 14px;
+	color: var(--ios-muted);
+}
+
+.ios-page .ios-panel {
+	border-radius: var(--ios-radius);
+	border: 1px solid rgba(255, 255, 255, 0.6);
+	background: var(--ios-glass);
+	backdrop-filter: var(--ios-blur);
+	box-shadow: var(--ios-shadow);
+}
+
+.ios-page .ios-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-bottom: 16px;
+	align-items: center;
+}
+
+.ios-page .ios-stat {
+	flex: 1;
+	min-width: 88px;
+	padding: 12px 14px;
+	border-radius: 12px;
+	text-align: center;
+	color: #fff;
+	font-weight: 600;
+}
+
+.ios-page .ios-stat--violet {
+	background: linear-gradient(135deg, #5e5ce6, #7d7aff);
+}
+.ios-page .ios-stat--pink {
+	background: linear-gradient(135deg, #ff375f, #ff6482);
+}
+.ios-page .ios-stat--cyan {
+	background: linear-gradient(135deg, #32ade6, #64d2ff);
+}
+.ios-page .ios-stat--orange {
+	background: linear-gradient(135deg, #ff9f0a, #ffb340);
+}
+
+.ios-page .ios-stat-label {
+	display: block;
+	font-size: 11px;
+	opacity: 0.9;
+	font-weight: 500;
+}
+
+.ios-page .ios-stat-num {
+	font-size: 22px;
+	line-height: 1.2;
+}
+
+.ios-page :deep(.el-table__header th) {
+	background: linear-gradient(180deg, #f5f3ff 0%, #ede9fe 100%) !important;
+	color: var(--ios-ink);
+	font-weight: 600;
+}
+
+.ios-page :deep(.el-button--primary) {
+	background: linear-gradient(135deg, #5e5ce6, #bf5af2);
+	border: none;
+}
+
+.ios-page :deep(.el-tag) {
+	border: none;
+	font-weight: 500;
+}

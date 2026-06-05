@@ -1,0 +1,36 @@
+/* iOS 多彩风格 — 与 OpenClaw 助手面板一致 */
+.layout-container .layout-aside {
+	background: linear-gradient(180deg, #1c1c1e 0%, #2c2c2e 55%, #1a1a2e 100%) !important;
+	box-shadow: 4px 0 24px rgba(94, 92, 230, 0.12) !important;
+	border-right: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+.layout-container .layout-aside .el-menu {
+	background: transparent !important;
+}
+
+.layout-container .layout-aside .el-menu-item,
+.layout-container .layout-aside .el-sub-menu__title {
+	color: rgba(255, 255, 255, 0.82) !important;
+	border-radius: 10px;
+	margin: 2px 8px;
+	width: calc(100% - 16px) !important;
+	transition: background 0.2s ease, color 0.2s ease;
+}
+
+.layout-container .layout-aside .el-menu-item:hover,
+.layout-container .layout-aside .el-sub-menu__title:hover {
+	background: rgba(94, 92, 230, 0.18) !important;
+	color: #fff !important;
+}
+
+.layout-container .layout-aside .el-menu-item.is-active,
+.layout-container .layout-aside .el-sub-menu.is-active > .el-sub-menu__title {
+	background: linear-gradient(90deg, rgba(94, 92, 230, 0.35) 0%, rgba(191, 90, 242, 0.2) 100%) !important;
+	color: #fff !important;
+	border-left: 3px solid #5e5ce6;
+}
+
+.layout-container .layout-aside .el-scrollbar__thumb {
+	background: rgba(255, 255, 255, 0.2);
+}

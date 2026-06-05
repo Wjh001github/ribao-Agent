@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.bisp.asiainfo.dao.DailyReportDao">
+
+    <!-- 定义 resultMap -->
+    <resultMap id="ReportedSumResultMap" type="com.bisp.asiainfo.entity.vo.ReportedSum">
+        <id property="name" column="name"/>
+        <result property="jobNumber" column="job_number"/>
+        <result property="ntNumber" column="nt_number"/>
+        <result property="reportCount" column="report_count"/>
+        <result property="jobDates" column="job_dates"/>
+        <result property="lateCount" column="late_count"/>
+    </resultMap>
+
+    <!-- 定义 ResultMap -->
+    <resultMap id="DeptDailyReportVOResultMap" type="com.bisp.asiainfo.entity.vo.DeptDailyReportVO">
+        <id property="reportId" column="report_id" />
+        <result property="deptName" column="dept_name" />
+        <result property="status" column="status" />
+        <result property="reportId" column="report_id" />
+        <result property="jobId" column="job_id" />
+        <result property="content" column="content" />
+        <result property="jobDescribe" column="job_describe" />
+        <result property="jobDuration" column="job_duration" />
+        <result property="correlationdmp" column="correlationdmp" />
+        <result property="completionStatus" column="completion_status" />
+        <result property="sort" column="sort" />
+        <result property="detailId" column="detail_id" />
+        <result property="name" column="name" />
+        <result property="jobNumber" column="job_number" />
+        <result property="ntNumber" column="nt_number" />
+        <result property="jobDate" column="job_date" />
+        <result property="weightDuration" column="weight_duration" />
+        <result property="totalDuration" column="total_duration" />
+        <result property="totalWeightDuration" column="total_weight_duration" />
+        <result property="processStatus" column="process_status" />
+        <result property="processComments" column="process_comments" />
+    </resultMap>
+
+    <!-- 定义 resultMap -->
+    <resultMap id="TotalReportSumVOMap" type="com.bisp.asiainfo.entity.vo.TotalReportSumVO">
+        <result property="totalReports" column="total_reports"/>
+        <result property="processStatus" column="process_status"/>
+    </resultMap>
+
+    <select id="getTotalReportsByDept" resultMap="TotalReportSumVOMap">
+        select
+        count(*) as total_reports,
+        SUM(CASE WHEN dr.process_status = '1' THEN 1 ELSE 0 END) AS process_status
+        FROM daily_work_report dr
+        WHERE dr.job_date = #{date}
+        <if test="ntNumbers != null and !ntNumbers.isEmpty()">
+            AND dr.nt_number IN
+            <foreach item="item" index="index" collection="ntNumbers" open="(" separator="," close=")">
+                #{item}
+            </foreach>
+        </if>
+    </select>
+
+    <select id="getReportedSumNum" resultType="java.lang.Integer">
+        SELECT COUNT(DISTINCT r.nt_number) AS count
+        FROM daily_work_report r
+        join employee_info e on r.nt_number = e.nt_number and e.status =1
+        WHERE r.job_date IN
+        <foreach item="item" index="index" collection="workDays" open="(" separator="," close=")">
+            #{item}
+        </foreach>
+    </select>
+
+
+    <select id="getReportedSum" resultMap="ReportedSumResultMap">
+        SELECT r.name, r.job_number, r.nt_number, COUNT(*) AS report_count,
+        GROUP_CONCAT(DISTINCT r.job_date) AS job_dates,
+        SUM(CASE WHEN DATE(r.create_time) != r.job_date THEN 1 ELSE 0 END) AS late_count
+        FROM daily_work_report r
+        join employee_info e on r.nt_number = e.nt_number and e.status =1
+        WHERE r.job_date IN
+        <foreach item="item" index="index" collection="workDays" open="(" separator="," close=")">
+            #{item}
+        </foreach>
+        GROUP BY r.name, r.job_number, r.nt_number
+        LIMIT #{pageSize} OFFSET #{offset}
+    </select>
+
+    <select id="getReportedSumByDept" resultMap="ReportedSumResultMap">
+        SELECT
+        t.name,
+        t.nt_number,
+        t.job_number,
+        t.report_count,
+        t.job_dates,
+        t.late_count
+        FROM (
+        select
+        a.name,
+        a.nt_number,
+        a.job_number,
+        COUNT(dwr.job_date) AS report_count,
+        GROUP_CONCAT(CASE WHEN dwr.job_date IS NULL THEN a.job_date END ORDER BY a.job_date) AS job_dates,
+        COUNT(CASE WHEN dwr.job_date != DATE(dwr.create_time) THEN 1 END) AS late_count
+        FROM (
+        SELECT s.job_date, r.name, r.nt_number, r.job_number
+        FROM (
+        select sh.date as job_date
+        from sys_holiday sh
+        where sh.date between #{startDate} and #{endDate} and type = 'WORKDAY'
+        ) s
+        CROSS JOIN (
+        SELECT ei.nt_number, ei.name, ei.job_number
+        FROM employee_info ei
+        INNER JOIN department_position_info dpi ON ei.post_id = dpi.id
+        WHERE ei.status = 1
+        <if test="deptName != null and deptName != ''">
+            AND dpi.dept = #{deptName}
+        </if>
+        ) r
+        ) a
+        LEFT JOIN daily_work_report dwr ON a.nt_number = dwr.nt_number AND a.job_date = dwr.job_date
+        GROUP BY a.name, a.nt_number, a.job_number
+        HAVING job_dates IS NOT NULL OR late_count > 0
+        ) t
+        ORDER BY LENGTH(t.job_dates) - LENGTH(REPLACE(t.job_dates, ',', '')) + t.late_count DESC
+        LIMIT #{pageSize} OFFSET #{offset}
+    </select>
+
+    <select id="getReportedSumNumByDept" resultType="java.lang.Integer">
+        SELECT COUNT(*) FROM (
+            select
+            a.name,
+            a.nt_number,
+            a.job_number,
+            COUNT(dwr.job_date) AS report_count,
+            GROUP_CONCAT(CASE WHEN dwr.job_date IS NULL THEN a.job_date END ORDER BY a.job_date) AS job_dates,
+            COUNT(CASE WHEN dwr.job_date != DATE(dwr.create_time) THEN 1 END) AS late_count
+            FROM (
+            SELECT s.job_date, r.name, r.nt_number, r.job_number
+            FROM (
+            select sh.date as job_date
+            from sys_holiday sh
+            where sh.date between #{startDate} and #{endDate} and type = 'WORKDAY'
+            ) s
+            CROSS JOIN (
+            SELECT ei.nt_number, ei.name, ei.job_number
+            FROM employee_info ei
+            INNER JOIN department_position_info dpi ON ei.post_id = dpi.id
+            WHERE ei.status = 1
+            <if test="deptName != null and deptName != ''">
+                AND dpi.dept = #{deptName}
+            </if>
+            ) r
+            ) a
+            LEFT JOIN daily_work_report dwr ON a.nt_number = dwr.nt_number AND a.job_date = dwr.job_date
+            GROUP BY a.name, a.nt_number, a.job_number
+            HAVING job_dates IS NOT NULL OR late_count > 0
+        ) subquery
+    </select>
+
+
+    <select id="getUnreportedDates" resultMap="DeptDailyReportVOResultMap">
+        SELECT a.name, a.nt_number, a.job_number,
+               a.dept as dept_name,
+               GROUP_CONCAT(a.job_date ORDER BY a.job_date) AS job_date,1 AS status
+        FROM (
+            SELECT s.job_date, r.name, r.nt_number, r.job_number, r.dept
+            FROM (
+                select sh.date as job_date
+                from sys_holiday sh
+                where sh.date between #{startDate} and #{endDate} and type = 'WORKDAY'
+            ) s
+        CROSS JOIN (
+            SELECT ei.nt_number,ei.name,ei.job_number,dpi.dept
+            FROM employee_info ei
+            JOIN department_position_info dpi ON dpi.id = ei.post_id
+            WHERE ei.nt_number IN
+            <foreach item="nt" index="index" collection="ntNumbers" open="(" separator="," close=")">
+                #{nt}
+            </foreach>
+            ) r
+            LEFT JOIN employee_leave el ON r.nt_number = el.nt_number
+            AND el.start_date &lt;= CONCAT(s.job_date, ' 00:00:00')
+            AND el.end_date &gt;= CONCAT(s.job_date, ' 23:59:59')
+            WHERE el.nt_number IS NULL
+        ) a
+        LEFT JOIN daily_work_report dwr ON a.name = dwr.name AND a.job_date = dwr.job_date
+        WHERE dwr.job_date IS NULL
+        GROUP BY a.nt_number, a.name, a.job_number, a.dept
+        ORDER BY a.nt_number, a.name, a.job_number, a.dept
+        LIMIT #{limit} OFFSET #{offset}
+    </select>
+
+    <select id="getUnreportedDatesNum" resultType="java.lang.Integer">
+        SELECT COUNT(DISTINCT a.name, a.nt_number, a.job_number) AS count
+        FROM (
+        SELECT s.job_date, r.name, r.nt_number, r.job_number
+        FROM (
+            select sh.date as job_date
+            from sys_holiday sh
+            where sh.date between #{startDate} and #{endDate} and type = 'WORKDAY'
+        ) s
+        CROSS JOIN (
+            SELECT ei.nt_number,ei.name,ei.job_number
+            FROM employee_info ei
+            WHERE ei.nt_number IN
+            <foreach item="nt" index="index" collection="ntNumbers" open="(" separator="," close=")">
+                #{nt}
+            </foreach>
+            ) r
+            LEFT JOIN employee_leave el ON r.nt_number = el.nt_number
+            AND el.start_date &lt;= CONCAT(s.job_date, ' 00:00:00')
+            AND el.end_date &gt;= CONCAT(s.job_date, ' 23:59:59')
+            WHERE el.nt_number IS NULL
+        ) a
+        LEFT JOIN daily_work_report dwr ON a.name = dwr.name AND a.job_date = dwr.job_date
+        WHERE dwr.job_date IS NULL
+    </select>
+
+</mapper>

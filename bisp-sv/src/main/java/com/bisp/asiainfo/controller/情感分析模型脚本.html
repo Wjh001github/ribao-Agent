@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Work Reports</title>
+</head>
+<body>
+<script>
+    // 定义情绪关键词及其位置
+    const positiveEmotions = [
+        { name: "非常满意", positions: [] },
+        { name: "出色", positions: [] },
+        { name: "成功", positions: [] },
+        { name: "高兴", positions: [] },
+        { name: "兴奋", positions: [] },
+        { name: "愉快", positions: [] },
+        { name: "满意", positions: [] },
+        { name: "快乐", positions: [] },
+        { name: "自豪", positions: [] },
+        { name: "鼓舞", positions: [] }
+    ];
+
+    const negativeEmotions = [
+        { name: "非常失望", positions: [] },
+        { name: "糟糕", positions: [] },
+        { name: "失败", positions: [] },
+        { name: "沮丧", positions: [] },
+        { name: "难过", positions: [] },
+        { name: "痛苦", positions: [] },
+        { name: "不满", positions: [] },
+        { name: "焦虑", positions: [] },
+        { name: "愤怒", positions: [] },
+        { name: "悲伤", positions: [] }
+    ];
+
+    const neutralEmotions = [
+        { name: "正常", positions: [] },
+        { name: "平淡", positions: [] },
+        { name: "中立", positions: [] },
+        { name: "普通", positions: [] },
+        { name: "稳定", positions: [] },
+        { name: "无特别感受", positions: [] },
+        { name: "一般", positions: [] },
+        { name: "普通", positions: [] },
+        { name: "平和", positions: [] },
+        { name: "无明显情绪", positions: [] }
+    ];
+
+    // 定义工作内容模板
+    const workTemplates = [
+        "今天完成了项目A的初步设计，进展顺利。",
+        "遇到了一些技术难题，但最终解决了。",
+        "与团队成员进行了有效的沟通，提高了工作效率。",
+        "完成了客户的需求调研，获得了客户的认可。",
+        "进行了代码重构，提高了代码的可维护性。",
+        "参加了团队会议，分享了项目进度。",
+        "遇到了一些挑战，但通过团队合作克服了。",
+        "完成了项目B的测试，没有发现重大问题。",
+        "与客户进行了深入交流，了解了他们的新需求。",
+        "完成了项目C的文档编写，确保了项目的顺利进行。"
+    ];
+
+    // 生成随机情绪
+    function getRandomEmotion(emotions) {
+        return emotions[Math.floor(Math.random() * emotions.length)];
+    }
+
+    // 生成随机工作内容
+    function getRandomWorkContent() {
+        return workTemplates[Math.floor(Math.random() * workTemplates.length)];
+    }
+
+    // 生成工作日报内容
+    function generateWorkReport(id) {
+        const emotionType = Math.floor(Math.random() * 3);
+        let emotion, workContent;
+
+        switch (emotionType) {
+            case 0:
+                emotion = getRandomEmotion(positiveEmotions);
+                workContent = getRandomWorkContent();
+                break;
+            case 1:
+                emotion = getRandomEmotion(negativeEmotions);
+                workContent = getRandomWorkContent();
+                break;
+            case 2:
+                emotion = getRandomEmotion(neutralEmotions);
+                workContent = getRandomWorkContent();
+                break;
+            default:
+                emotion = getRandomEmotion(neutralEmotions);
+                workContent = getRandomWorkContent();
+        }
+
+        // 插入情绪关键词到工作内容中
+        const emotionIndex = workContent.length > 20 ? Math.floor(Math.random() * (workContent.length - emotion.name.length)) : 0;
+        const text = workContent.slice(0, emotionIndex) + emotion.name + workContent.slice(emotionIndex);
+
+        return {
+            ID: id,
+            文本: text,
+            实体名: emotion.name,
+            实体及对应位置: {
+                start: emotionIndex,
+                end: emotionIndex + emotion.name.length
+            }
+        };
+    }
+
+    // 生成100条工作日报内容
+    const workReports = [];
+    for (let i = 1; i <= 400; i++) {
+        workReports.push(generateWorkReport(i));
+    }
+
+    // 将生成的内容保存为JSON文件
+    const jsonString = JSON.stringify(workReports, null, 2);
+    const blob = new Blob([jsonString], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'work_reports.json';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+</script>
+</body>
+</html>

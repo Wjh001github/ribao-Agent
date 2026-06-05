@@ -1,0 +1,55 @@
+# ribao — Docker Desktop 项目组「ribao」：frontend + backend + redis
+# 整栈：docker compose up -d
+# 点 frontend 播放：会连带启动 backend、redis（depends_on）
+# MySQL 使用宿主机 3306（需本机已建库 bisp_job_daily）
+
+name: ribao
+
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: ribao-redis
+    ports:
+      - "6379:6379"
+    command: redis-server --requirepass 123456
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "123456", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  backend:
+    build:
+      context: ./bisp-sv
+      dockerfile: Dockerfile
+    container_name: ribao-backend
+    ports:
+      - "9090:9090"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      SPRING_REDIS_HOST: redis
+      SPRING_REDIS_PORT: "6379"
+      SPRING_REDIS_PASSWORD: "123456"
+      SPRING_DATASOURCE_DRUID_MASTER_URL: "jdbc:mysql://host.docker.internal:3306/bisp_job_daily?useUnicode=true&characterEncoding=UTF-8&autoReconnect=true&failOverReadOnly=false&serverTimezone=GMT%2B8"
+      SPRING_DATASOURCE_DRUID_MASTER_USERNAME: root
+      SPRING_DATASOURCE_DRUID_MASTER_PASSWORD: "123456"
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./日报前端
+      dockerfile: Dockerfile
+    container_name: ribao-frontend
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8888:8888"
+    depends_on:
+      backend:
+        condition: service_started
+    restart: unless-stopped

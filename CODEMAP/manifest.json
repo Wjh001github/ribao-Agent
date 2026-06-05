@@ -1,0 +1,1195 @@
+{
+  "version": 2,
+  "generatedAt": "2026-06-05T10:04:10.145Z",
+  "projectRoot": "D:\\Java\\ribao",
+  "indexedCommit": null,
+  "fileCount": 289,
+  "shards": [
+    {
+      "name": "controller",
+      "count": 22
+    },
+    {
+      "name": "dao",
+      "count": 22
+    },
+    {
+      "name": "entity",
+      "count": 37
+    },
+    {
+      "name": "frontend-misc",
+      "count": 132
+    },
+    {
+      "name": "frontend-views",
+      "count": 22
+    },
+    {
+      "name": "mapper",
+      "count": 5
+    },
+    {
+      "name": "service",
+      "count": 49
+    }
+  ],
+  "files": [
+    {
+      "path": "bisp-sv/pom.xml",
+      "blobSha": "0ad1237b52aa94c8f2df41f72fa8a53fecf000de"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/SpringBispApplication.java",
+      "blobSha": "2de43bb43e42a987f1794010412003d05cb2bdf8"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/AppConfig.java",
+      "blobSha": "519dccfdd52a144376aa02f1c43be20e7a7d17a5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/AssistantAuth.java",
+      "blobSha": "f64984379b9d97b6ef0ef3ec00cc551fe7b80dfe"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/JwtTokenFilter.java",
+      "blobSha": "8c77bae0aed6fa2feeb95f172e4ce109d26a8f42"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/ScheduledTasks.java",
+      "blobSha": "078eb732a359a93bdcbe44e2bfeb753f8c5379fc"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/SecurityConfig.java",
+      "blobSha": "8ddbfd76731b63fac7764874ec32235130da0a5f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/WebConfig.java",
+      "blobSha": "e8eacd8a2d97a3f22006fa345fee58debf18c9d5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/AssistantBusinessTripController.java",
+      "blobSha": "9c1ed6410c670dab4921a45a28710a3391d0a10e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/AssistantNoticeController.java",
+      "blobSha": "9532967b5f70c0bae0de9c96d8df7b163274d46b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/BusinessTripController.java",
+      "blobSha": "2e225a962125a4820d7d9970a48418bf04f9fa68"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/CreateTableController.java",
+      "blobSha": "46f2e3ced917fd47302771b20179cb04ba92638a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DailyReportController.java",
+      "blobSha": "81eb10a07929a67977c4513f40d5f04e4543f771"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DeepSeekAPi.java",
+      "blobSha": "1bbe8726f80e64851eb93049fb5e7e5eaa58a9b8"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DepartmentController.java",
+      "blobSha": "d3f383407eee7557bc278c52ca7b8714366b6051"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeeController.java",
+      "blobSha": "3bb5a02801b7b919aeb4188c991b514c395f901a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeeLeaveController.java",
+      "blobSha": "30926ff57ace91c409c12c932c51e884b8a813ce"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeePositionController.java",
+      "blobSha": "3c62b708fdfca36e6b9eeae6653e3d0b083877f5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/LapController.java",
+      "blobSha": "c3807f124b38cacbfea80302f166e7838076d359"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/LoginController.java",
+      "blobSha": "f27ef467ca82791b2ecfbd92b53580f3b6d3f75b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/NotificationController.java",
+      "blobSha": "a3a4c60c5cc014677dfa1bb81af225e6270319c9"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/PositionController.java",
+      "blobSha": "b7623edd0fd6710f0810fe0a4dabfbd400f89d0e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/PositionPlansController.java",
+      "blobSha": "1395a926c12570cc2070fa2e1f9f1fb740293c98"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/ProblemFeedbackController.java",
+      "blobSha": "c971957047ad6d8a8459b412bfa249306232174d"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/ReportReminderTask.java",
+      "blobSha": "405736d129a30048b48758d4f67b9c03512b4550"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/RoleController.java",
+      "blobSha": "014fd4ba3053233fa2a428611e1ac5435556432e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/BusinessTripDirectiveDao.java",
+      "blobSha": "c4c5b36b89f27ac1d2d5803d7a98b995ff0ab1f1"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/BusinessTripInstanceDao.java",
+      "blobSha": "8ca4e8ff71b5e67dda2c44e026c43cba3e5c96f9"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/ClassifyTreeDao.java",
+      "blobSha": "c24fb9f7b7876f0fe46ca78389cf0b24163e8738"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DailyReportDao.java",
+      "blobSha": "f2083a78dd195cb73f025c971eb0044476113e5a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DailyWorkDetailDao.java",
+      "blobSha": "03f56035889ff5d1c5b791de3110c4ddf643d958"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DepartmentPositionDao.java",
+      "blobSha": "158a995ed009540b8796ce4661dc674d7860ac6b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeeDao.java",
+      "blobSha": "b59e0e4756ef3a2c7f80e7ac4edce1ba2b0d47f3"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeeLeaveDao.java",
+      "blobSha": "49f383c910c913dac451f95de6935289ce11381e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeePositionDao.java",
+      "blobSha": "4cb0565aabc82e2121a3b2f6eb0b951c6a3802c2"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/LapDao.java",
+      "blobSha": "a5cc86aee079d9a3fb3038382489689ddfea5719"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/MonthlyReportDao.java",
+      "blobSha": "4a3f136c0dead6ef96ac9968b1560f6ff5574541"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/NotificationDao.java",
+      "blobSha": "7497f24b6a8670fdfd8ba56b47e1d352bee0e8d5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/PositionPlanDao.java",
+      "blobSha": "34401dd23c2fabb46d423942f80b6af4e7bb3054"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/ProblemFeedbackDao.java",
+      "blobSha": "eabf5c8efb06f496245bac476e69dd9e81244e72"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/RibaoAssistantAuditLogDao.java",
+      "blobSha": "deb0ebe73b03389ca783693838aac3b786fedf10"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/RoleDao.java",
+      "blobSha": "4453365d6ae6a9a4f96adc0d410b9236074f103a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/SysConfigDao.java",
+      "blobSha": "cb7de045a7f94ffeb292e94518524865983a0f6b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/SysHolidayDao.java",
+      "blobSha": "c7014d98824c6d753da3e5088f8a337c48d66ca5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/UserHabitDao.java",
+      "blobSha": "dff1b6e59f56e531470b421dc4d45bbfd16f014c"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/WorkDao.java",
+      "blobSha": "ad34c6872826e79fd741f07790c28eb229b2054b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/BusinessTripDirective.java",
+      "blobSha": "c91e761bd87eb2e745db45df600d40b0946d2c15"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/BusinessTripInstance.java",
+      "blobSha": "e30a424bee11802d9b60e26673110280103acfb5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/ClassifyTree.java",
+      "blobSha": "e55c8e9f8001f78b945f5be29c72634441a4bb4a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DailyReport.java",
+      "blobSha": "68c4c628f59ab0158f28ce6e06fce6cd0e061e18"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DailyWorkDetail.java",
+      "blobSha": "58682febe25a987bc00d6f17f6ca593040813f21"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DepartmentPosition.java",
+      "blobSha": "8bcc35126b91faf18d52fda50d19de083354c2d0"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Employee.java",
+      "blobSha": "aaec072b0c845e89efb5a85cddab8fc618dba7df"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/EmployeeLeave.java",
+      "blobSha": "984b6255b0581e7e7d4d8e67a01ec0dff04d8a6e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/EmployeePosition.java",
+      "blobSha": "8c1e8756b8c5d2039f040f28a37db62723b99571"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/LapInfo.java",
+      "blobSha": "dd989c19489a7c294d0b4707e452dfc42957f599"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/MonthlyReport.java",
+      "blobSha": "f1aa9502d315578874093a746e56f70cee622f33"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Notification.java",
+      "blobSha": "b181b65e8b32c7bcc598efac517c0a2442891c0f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/NotificationComment.java",
+      "blobSha": "d3920f30dfab0c3a231b9031460a3d3170a3b618"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/NotificationReadStatus.java",
+      "blobSha": "182cec4a9a8e22405444fc43dfd204ef4f415b02"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/OverlapPeriod.java",
+      "blobSha": "41d7885075a1ebab8fc639755384086377892fef"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/PositionPlan.java",
+      "blobSha": "b5c45e2b331dc0f0c6a663a03759d419dc2e438e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/PostSchemeWordContent.java",
+      "blobSha": "f98afcd6cbb36d929fed64523afa9adb6d63ac5c"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/ProblemFeedback.java",
+      "blobSha": "9e36f355c3db127e50304e861a54ed5ecfa7195b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/RibaoAssistantAuditLog.java",
+      "blobSha": "4c6a095d2896b98a6b34c5398cfff23542a56c4c"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Role.java",
+      "blobSha": "b7638a4823661be9081aa5332dd1c1812bff51a8"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/SysConfig.java",
+      "blobSha": "9d1865f74793bf5efad1cbdb604182fa9d27b19a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/SysHoliday.java",
+      "blobSha": "5c35b1c1e576be6866062ed46c2969b859facece"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/UserHabit.java",
+      "blobSha": "f02d58ad9b151f2c8234decd819d357f494501b5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/WorkOrder.java",
+      "blobSha": "1b52f859027640228428e890aaefe6ad9d3d36d7"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/EmployeeRequestDto.java",
+      "blobSha": "9c25a478125f19a9d02a0d5ad6ebdb4bfd115f13"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/LoginRequestDto.java",
+      "blobSha": "92c747ffa55d84f234b4ab4de5d5cbade6839347"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/PageResult.java",
+      "blobSha": "b2f1bc5ef4ec9a415a7fa97080be744c2f744450"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/ReportRequestDto.java",
+      "blobSha": "1dd3010f089f73595e08b7847d5a34ce7a99d5d5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/DailyReportVO.java",
+      "blobSha": "87547969cb5e76491a64c0ed1612502a8a8a1fb3"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/DeptDailyReportVO.java",
+      "blobSha": "ebf452ac6cf3117c58c1205038c06151db6d4567"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/EmployeeShowVo.java",
+      "blobSha": "cebd7000d8f3c776c0c7017a0c4dc8dcb7555338"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/EmployeeVO.java",
+      "blobSha": "aafa9d615c87122638a222e480aad1f547cfc707"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/LowerReportVO.java",
+      "blobSha": "0e4983728b90c614b83901748a4b0f8c892c44b7"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/PositionPlanTreeVO.java",
+      "blobSha": "b80805f7df9a8548a8372fb371a4b28a46cddbda"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/PositionPlanVO.java",
+      "blobSha": "ae5b1dd75e64aa422f9c6df77d551b3523c19c0f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/ReportedSum.java",
+      "blobSha": "fa7c4b8502e5d1a4f8d918b41bd28b2bd950d461"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/TotalReportSumVO.java",
+      "blobSha": "987a02fa153573adff6da41cf1df2d87c6db7b60"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/BusinessTripService.java",
+      "blobSha": "a283d7dcab9c08536539492e097ba5371b3fdb3f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ClassifyTreeService.java",
+      "blobSha": "5e47a9ff9f85e264a1511d629f4d26879478ab80"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DailyReportService.java",
+      "blobSha": "7c8d2291820aaec87cf16273ea92cb7ab0a57720"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DailyWorkDetailService.java",
+      "blobSha": "a5299f487d8ae423c6628b83a0e2075bfd42f5e7"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DepartmentService.java",
+      "blobSha": "32625f7f8cecff85bc8f0769a4edc49b53ed6da5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeeLeaveService.java",
+      "blobSha": "506ddeef83b7514d2e6ad75463f6c0ab22e890ba"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeePositionService.java",
+      "blobSha": "a4e20b43d45f90ade6e2fd772ba0b63690cf6d94"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeeService.java",
+      "blobSha": "6da49433e4b013471c62c228f50d5737151d2fe5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/LapService.java",
+      "blobSha": "3dbaf8a75c185b800bae4637bedeab763b3416ac"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/LoginService.java",
+      "blobSha": "ce8557b8a5ec5a8869d41fee8ba8239d44b49bbc"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/MonthlyReportService.java",
+      "blobSha": "deb5ceba3ec94a0ed9aa301e4d25d18b65bf830d"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/NotificationService.java",
+      "blobSha": "8e2a9ef4e8204c91fe9fa3c1a94069022bd99fbe"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/PositionPlansService.java",
+      "blobSha": "fc2b50f807a89f1ecf03bd528a17f703df9b0358"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ProblemFeedbackService.java",
+      "blobSha": "4fa406b20a713c31ee36a7ba5081b89a138b0093"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ReportService.java",
+      "blobSha": "9b24bd45ec0b921759dff282bcbd5a80087250ce"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/RoleService.java",
+      "blobSha": "5f70932927cbe8ea57be95fc98fda08b1cb50183"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/SysHolidayService.java",
+      "blobSha": "8a3c9e8fb45fc6cd232146b235ab1d6565cbd2ee"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/UserHabitService.java",
+      "blobSha": "02d3e25af8da130c26c4398ac97a64cfa713dcdc"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/WorkService.java",
+      "blobSha": "1992b8bb607a6c6185560aaf053d0c179e35af7a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/BusinessTripServiceImpl.java",
+      "blobSha": "aef70d682670b93a70a937b947d7aca46d34ef68"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ClassifyTreeServiceImpl.java",
+      "blobSha": "4625abf1c27627fedf77ecde2a0ab1bbfd239436"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DailyReportServiceImpl.java",
+      "blobSha": "94c695900206625684341198161f554841829278"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DailyWorkDetailServiceImpl.java",
+      "blobSha": "ad5081a82fa9a615ad570ba0042c0edec31236cd"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DepartmentPositionServiceImpl.java",
+      "blobSha": "546e2c9b4c3b2c9c009fbc155e51a3ff7916efe6"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeeLeaveServiceImpl.java",
+      "blobSha": "919334ee862f40e89d750c41dd65cf101b087879"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeePositionServiceImpl.java",
+      "blobSha": "c66cca6b646b0a576a25b2fb362cff4f18a4b484"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeeServiceImpl.java",
+      "blobSha": "529e5226fade73bdd2ccd28ecb59686d1e3cb2a1"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/LapServiceImpl.java",
+      "blobSha": "7854ef144ea25a703f25806b6fcd9870f7d8e09e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/LoginServiceImpl.java",
+      "blobSha": "19a369f16b51a36c856bde4de9120971eec11d30"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/MonthlyReportServiceImpl.java",
+      "blobSha": "b254fc35ba3af5e6d747590d051110173fb67980"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/MyUserDetailsService.java",
+      "blobSha": "3b20099ad6480ca3962af66922d297ee4090c6ce"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/NotificationServiceImpl.java",
+      "blobSha": "6c7174208f73f7e912ebccce8177446bc200c695"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/PositionPlansServiceImpl.java",
+      "blobSha": "bc4e6107352dcdd72ef907c96065b4249b656c65"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ProblemFeedbackServiceImpl.java",
+      "blobSha": "435adc6fdc256344a897668e3ff58e0d49ffd03f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ReportServiceImpl.java",
+      "blobSha": "204838c6ab65fa8f1a60da1e2791a786448ca1af"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/RoleServiceImpl.java",
+      "blobSha": "70f345bcf01058e7bc138fad03641471d3daadbe"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/SysHolidayServiceImpl.java",
+      "blobSha": "68f6615aa83f0f38f6961b384be42194300a83a6"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/UserHabitServiceImpl.java",
+      "blobSha": "500feaffbd8f31a8dfe1444a9c8de6b4cb57d99c"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/WorkServiceImpl.java",
+      "blobSha": "ed949882633c01db84e2ee7bf7ba4a2e610c163f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/JwtInterceptor.java",
+      "blobSha": "95b42820abef5eb4f9b828410b7a774cb2895362"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/PasswordUtils.java",
+      "blobSha": "54128bab8914b729437741fa318a4472f411be57"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/TokenUtils.java",
+      "blobSha": "c56ec84b52d46041fff9ee12a2dbd4446c94b8e5"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/UserInfo.java",
+      "blobSha": "d7cc06610bf990ed0764fd2aa5261970286d534a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/annotation/RemoteLog.java",
+      "blobSha": "84f2a8706827e3d6a3564f1193fdf58b8156ed87"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/aspectj/RemoteLogAspect.java",
+      "blobSha": "6d9a78c352c8c0bb4e5537ef132e5f42cc6fd994"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/config/RuoYiConfig.java",
+      "blobSha": "9fffc0694d04fd1a92914eebfbfbb81bb8b8e19d"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/config/XxlJobConfig.java",
+      "blobSha": "ef7fb12fe8e9fc4dd610acafd040078734ec00e4"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/constant/Constants.java",
+      "blobSha": "f9ba226ec02900f348a4fa06990f2fe854ccd306"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/constant/HttpStatus.java",
+      "blobSha": "6bf288c7d33012b71f6c844428022b7e68bda9da"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/controller/UnsubmittedReportJobHandler.java",
+      "blobSha": "178a1b8d39fe08508d2dec59781c77c167cfb3ef"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/domain/AjaxResult.java",
+      "blobSha": "8a3b2bd41bea8b63719048c73638da2371a3274b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/redis/LocalAndRedisCacheService.java",
+      "blobSha": "8d6482591bd4fdd3d9c039107b35a356d5d6a18a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/redis/RedisCache.java",
+      "blobSha": "ef03ce04e00ff043fceb1631de72f6ed63e46e6b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/text/CharsetKit.java",
+      "blobSha": "fe7e2654effd733d30b5df0c0d0764625906dc12"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/text/Convert.java",
+      "blobSha": "0011fd93384bf1280d138e298eb7e2f2265ce20f"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/core/text/StrFormatter.java",
+      "blobSha": "ce81cd65debd52ad4dc2d1a6d731bc491c4c03bd"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/filter/RepeatableFilter.java",
+      "blobSha": "7163ea79c68337eca4616496958bf471aa7f1449"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/filter/RepeatedlyRequestWrapper.java",
+      "blobSha": "be037f7f7fbdc96d1a2e37e263974de741e2447a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/utils/StringUtil.java",
+      "blobSha": "17ff157fd61c0377682bd2b86c152c4b3b27cb45"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/utils/http/HttpHelper.java",
+      "blobSha": "0f07ebfa33edb07c44d7c254186966d5b88e19a8"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/base/utils/spring/SpringUtils.java",
+      "blobSha": "b36c475840e9ee9451f4b3a23f1b8f5101c10c70"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/component/MinioComponent.java",
+      "blobSha": "73d5eeedb99b9722ef80d0f0d547fb6efd0164cd"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/controller/MinioController.java",
+      "blobSha": "0373101ea527d3c5c9b7e411fab315608e64a272"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/controller/RemoteController.java",
+      "blobSha": "e44d9f7182b04a7f2ac20fe8ba859842cc66cf0b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/controller/SsoController.java",
+      "blobSha": "0eca65349984d7ccfd0ded76af819c4d2e5eee39"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/contstant/SessionConstant.java",
+      "blobSha": "e9d0075957e762eee56b2178a76c37671862e630"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/dao/master/RouteDao.java",
+      "blobSha": "0eb7ee710f67d3def8bdb7b756cf479bc29f24bb"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/dao/master/TableDao.java",
+      "blobSha": "ced31c08f45a588ad3a3da4995fffb6b7491ccdf"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/filter/FilterConfig.java",
+      "blobSha": "a3a969826069be62c6c9aa635f0fe1ce94167bf0"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/filter/SessionFilter.java",
+      "blobSha": "8f0c2d985fd8d00538be979797c9d497cd59c1e8"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/interceptor/UserSsoInterceptor.java",
+      "blobSha": "59b668f546baeb5cc44cdec0f22637c1b09e0d18"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IHzsSsoService.java",
+      "blobSha": "82ad36b9e1235b05b82e6ac672c312ff4836ccd0"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IMinioService.java",
+      "blobSha": "779d3090a8f2efd278f5d6c298beef20edceb73e"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IRemoteService.java",
+      "blobSha": "c2012bc134ba7250a3ede321ad126df886af9c12"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IRouteService.java",
+      "blobSha": "bbe93ada49f04de9c182275557ae7e27b84edf7b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/ITableService.java",
+      "blobSha": "9dc233a2774d410ad1a3c38019d93e3713b6e8f9"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/HzsSsoServiceImpl.java",
+      "blobSha": "7403d8a9d0adeb6b62163c4c118d5e4833671252"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/MinioServiceImpl.java",
+      "blobSha": "ea153b728c2f76943daf6f3d4b2af2e249197536"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/RemoteServiceImpl.java",
+      "blobSha": "b6f74e477376553560032ec9dc222f4a6e3b2a53"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/RouteServiceImpl.java",
+      "blobSha": "82c9a8fbb24a37d4814b8841f666f0f10bc5564a"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/TableServiceImpl.java",
+      "blobSha": "775843206466af9ca0bc978c5ada1266f1393faf"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/common/config/CorsConfig.java",
+      "blobSha": "15ff8fb3ab5914800acbf7d34350569c3597ab56"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/common/config/InterceptorConfig.java",
+      "blobSha": "17c3e582c541e96a0fd34ccc2a5f0972aade87c1"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/common/config/MasterDataSourceConfig.java",
+      "blobSha": "21efc750bdc03a67ac5a6108b43943626e191322"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/common/config/MinIOConfig.java",
+      "blobSha": "ffba5ac4f8918b459bd1389e2f129ad53cfb72a3"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/common/config/SlaveDataSourceConfig.java",
+      "blobSha": "0193bb8edab1c83e71957b13152581028063584b"
+    },
+    {
+      "path": "bisp-sv/src/main/java/com/bisp/common/util/ObjUtil.java",
+      "blobSha": "51b48c645b5bae5d02df9d874fb5070e790d9122"
+    },
+    {
+      "path": "bisp-sv/src/main/resources/mapper/master/DailyReportDao.xml",
+      "blobSha": "1c788c95590265ec77d2e27332e91ae077677290"
+    },
+    {
+      "path": "bisp-sv/src/main/resources/mapper/master/DailyWorkDetailDao.xml",
+      "blobSha": "5a461549d7437b0852181d51ffd0c5ed68039476"
+    },
+    {
+      "path": "bisp-sv/src/main/resources/mapper/master/EmployeeDao.xml",
+      "blobSha": "0c933794207a32395cea5fcdd4ce4c9a199e63c3"
+    },
+    {
+      "path": "bisp-sv/src/main/resources/mapper/master/EmployeeLeaveDao.xml",
+      "blobSha": "e5c0c863b58f36a79d21bac2a3276c9f914464db"
+    },
+    {
+      "path": "bisp-sv/src/main/resources/mapper/master/MonthlyReportDao.xml",
+      "blobSha": "53a42395eca57bdea69ab5e58b5f7167741af797"
+    },
+    {
+      "path": "bisp-sv/src/test/java/TestPassWord.java",
+      "blobSha": "f66a70220849317fbbe3af4ac08e554941d43313"
+    },
+    {
+      "path": "bisp-sv/src/test/java/com/bisp/asiainfo/StringReverse.java",
+      "blobSha": "eb0cd8da5cb17e1138e8f2512bdbb716aaf99286"
+    },
+    {
+      "path": "bisp-sv/src/test/java/com/bisp/asiainfo/TestHoliday.java",
+      "blobSha": "b97589e1a880f0e68ce429819d9c3c2aa5d52500"
+    },
+    {
+      "path": "bisp-sv/src/test/java/com/bisp/asiainfo/TestMonthSum.java",
+      "blobSha": "8519e2b6743cac5103a3c867f9635fcb649137cc"
+    },
+    {
+      "path": "bisp-sv/src/test/java/com/bisp/asiainfo/TestPwdMD5.java",
+      "blobSha": "f7deeedb5d9fbb96dbe0af4228f83b0e1236cfac"
+    },
+    {
+      "path": "bisp-sv/src/test/java/com/bisp/asiainfo/passwordMD5.java",
+      "blobSha": "ff120a6e80967779616aa9ba606602a5ab1b510a"
+    },
+    {
+      "path": "日报前端/.eslintrc.js",
+      "blobSha": "f4a9b6e2ec729b90cb43a39e6075d3bf91319427"
+    },
+    {
+      "path": "日报前端/.prettierrc.js",
+      "blobSha": "cff490ad8fcec8b421c4aa9d3a0bc4759590195e"
+    },
+    {
+      "path": "日报前端/src/App.vue",
+      "blobSha": "bc21f07befec462cb747840622d32edc78f157a1"
+    },
+    {
+      "path": "日报前端/src/api/login/index.ts",
+      "blobSha": "a681bdf3ea3b504baacb6b6ced488853e4f415ee"
+    },
+    {
+      "path": "日报前端/src/api/menu/index.ts",
+      "blobSha": "80a83ec6030ae7ab4d0bb655a3863e6d184d9ad5"
+    },
+    {
+      "path": "日报前端/src/api/report/index.ts",
+      "blobSha": "f101169bbc36a332011de955a1c9c0fd97ecaa93"
+    },
+    {
+      "path": "日报前端/src/components/OpenClawChat.vue",
+      "blobSha": "534a13987e45bb14665bc6d704d6d6845b38803c"
+    },
+    {
+      "path": "日报前端/src/components/svgIcon/index.vue",
+      "blobSha": "81289e4402105cd5ba74288f2129cc9e0130a451"
+    },
+    {
+      "path": "日报前端/src/components/table/index.vue",
+      "blobSha": "84636001137485bd58de08da77fff55e4aabe021"
+    },
+    {
+      "path": "日报前端/src/components/table/index2.vue",
+      "blobSha": "8c761ee78760f1fb91f19a8b90ac15f8ba2f852b"
+    },
+    {
+      "path": "日报前端/src/composables/useOpenClawChat.ts",
+      "blobSha": "1a650a0c5971698b69938f84a47ebafaf32fa926"
+    },
+    {
+      "path": "日报前端/src/directive/authDirective.ts",
+      "blobSha": "5971e64fa6d8475154cc881d9f55596c64b8512f"
+    },
+    {
+      "path": "日报前端/src/directive/customDirective.ts",
+      "blobSha": "c67350f555ecb3609b0ceb452df80e8a2db44dfc"
+    },
+    {
+      "path": "日报前端/src/directive/index.ts",
+      "blobSha": "e2e1c57ce53e379537acb489f6eda682e34fc65d"
+    },
+    {
+      "path": "日报前端/src/i18n/index.ts",
+      "blobSha": "5fbe54180ccee2a1430a7f63e4d15379e4ce468e"
+    },
+    {
+      "path": "日报前端/src/i18n/lang/en.ts",
+      "blobSha": "83d1129d1b1c9e94a3b635a7cd694c4febe27375"
+    },
+    {
+      "path": "日报前端/src/i18n/lang/zh-cn.ts",
+      "blobSha": "e0713b94c5419d6af8d5f6a4c556d70105ecd0aa"
+    },
+    {
+      "path": "日报前端/src/i18n/lang/zh-tw.ts",
+      "blobSha": "35e406fe76783f17bee56c662aec6b3f5efbb338"
+    },
+    {
+      "path": "日报前端/src/i18n/pages/formI18n/en.ts",
+      "blobSha": "b3c54d608a7dc67602ef4e2feb7a12cff96cd3d3"
+    },
+    {
+      "path": "日报前端/src/i18n/pages/formI18n/zh-cn.ts",
+      "blobSha": "0bed3ec36fb71abb80d275dcc3ed97d086a93606"
+    },
+    {
+      "path": "日报前端/src/i18n/pages/formI18n/zh-tw.ts",
+      "blobSha": "393ac03b73ebd41bec9e0fc64681c455b6726ce1"
+    },
+    {
+      "path": "日报前端/src/i18n/pages/login/en.ts",
+      "blobSha": "2654a188c4c3880393fd4fd8f50d6fb0bf6ecf4a"
+    },
+    {
+      "path": "日报前端/src/i18n/pages/login/zh-cn.ts",
+      "blobSha": "21c67a884f8336c1cdfb6043b0506625b12f8016"
+    },
+    {
+      "path": "日报前端/src/i18n/pages/login/zh-tw.ts",
+      "blobSha": "138e8c826ab2835238f038627349338bbbde73f5"
+    },
+    {
+      "path": "日报前端/src/layout/component/aside.vue",
+      "blobSha": "cb6bd48cb5f18055d0714f8caf3752048f2d431e"
+    },
+    {
+      "path": "日报前端/src/layout/component/columnsAside.vue",
+      "blobSha": "e75e38d209f1abdb87cd6eba00cdb654b06cc6ce"
+    },
+    {
+      "path": "日报前端/src/layout/component/header.vue",
+      "blobSha": "29aa179430e0f238cc00eba5a3cf8c9acca2948c"
+    },
+    {
+      "path": "日报前端/src/layout/component/main.vue",
+      "blobSha": "36cec94398fc845cbd4c0ab972dfc80fde60ada8"
+    },
+    {
+      "path": "日报前端/src/layout/footer/index.vue",
+      "blobSha": "d32687afc9d33e7e3b85e3eb52445598ad0332e2"
+    },
+    {
+      "path": "日报前端/src/layout/index.vue",
+      "blobSha": "b268797d87db6cf08116b29cfdcb79fc4fe5f6f3"
+    },
+    {
+      "path": "日报前端/src/layout/lockScreen/index.vue",
+      "blobSha": "553c219b657784b37b2a22cfa34a16f8915a629b"
+    },
+    {
+      "path": "日报前端/src/layout/logo/index.vue",
+      "blobSha": "7bb8a30ce99b0febf627017fc8c03ee546c28d40"
+    },
+    {
+      "path": "日报前端/src/layout/main/classic.vue",
+      "blobSha": "8502a5beb798ae1059443756476f37cdbb3bb89e"
+    },
+    {
+      "path": "日报前端/src/layout/main/columns.vue",
+      "blobSha": "f0e001bbb5f3cf897c0c1910f5639e1979aeac5b"
+    },
+    {
+      "path": "日报前端/src/layout/main/defaults.vue",
+      "blobSha": "8122aef4363ebf61da1ac6c3274aa24c86963d68"
+    },
+    {
+      "path": "日报前端/src/layout/main/transverse.vue",
+      "blobSha": "ca0cb57308ebdc880c81879cfe6d8e01c1b16ea3"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/index.vue",
+      "blobSha": "7a46d5e3c581022ada5a2ea17f17cbb9284c0410"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/tagsView/contextmenu.vue",
+      "blobSha": "92a228dc49b811aa77c728d00033743958221924"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/tagsView/tagsView.vue",
+      "blobSha": "6dddc41e9218d8131f8d736f8ed04fdd983f46a6"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/breadcrumb.vue",
+      "blobSha": "7dfaca67f9dbf621eaa998a7c870f544e15fdb97"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/closeFull.vue",
+      "blobSha": "080dad52b296f224cb2b4a65f36c1d45378ac065"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/index.vue",
+      "blobSha": "bd8804a697c4134d26ba192e13d76c9bc077ced7"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/search.vue",
+      "blobSha": "ca2ec58d950b07e861570a672d3cc49cd14f7a18"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/setings.vue",
+      "blobSha": "faecb7bad360c81de0c2c6fa1dfdd157f69f65b4"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/user.vue",
+      "blobSha": "0e89820705ec1765fbb0011c5f458a7e1fbf164d"
+    },
+    {
+      "path": "日报前端/src/layout/navBars/topBar/userNews.vue",
+      "blobSha": "340d8809b1776b8936ae6fea4e32b87a1830e653"
+    },
+    {
+      "path": "日报前端/src/layout/navMenu/horizontal.vue",
+      "blobSha": "0b20b2e36211aa282c7be055048b519969831b78"
+    },
+    {
+      "path": "日报前端/src/layout/navMenu/subItem.vue",
+      "blobSha": "b983e8e2aed76108673373ad956f3ac44822540c"
+    },
+    {
+      "path": "日报前端/src/layout/navMenu/vertical.vue",
+      "blobSha": "743ca8581f88594769e5873938e2950e3219ee4b"
+    },
+    {
+      "path": "日报前端/src/layout/routerView/iframes.vue",
+      "blobSha": "8e1f9583bea272456bd3ca1984c5cc04b4082f29"
+    },
+    {
+      "path": "日报前端/src/layout/routerView/link.vue",
+      "blobSha": "1547630a62ed7a6d849058864848ad84d78c3960"
+    },
+    {
+      "path": "日报前端/src/layout/routerView/parent.vue",
+      "blobSha": "4124f7f8107ac9c7f897fad779a190c4b369f118"
+    },
+    {
+      "path": "日报前端/src/main.ts",
+      "blobSha": "bf2ecd4d7862ad4230d894da0a94fee56a0add0b"
+    },
+    {
+      "path": "日报前端/src/router/backEnd.ts",
+      "blobSha": "a03c7ee041b0816ed249c5a36b4158562d558ff6"
+    },
+    {
+      "path": "日报前端/src/router/frontEnd.ts",
+      "blobSha": "8afbba0a4496711aafee71902d42c3bbd707f2ca"
+    },
+    {
+      "path": "日报前端/src/router/index.ts",
+      "blobSha": "b370485cd52228bed8bbead105f7035900d4c5f4"
+    },
+    {
+      "path": "日报前端/src/router/route.ts",
+      "blobSha": "7ec17968d71d4f2c4a874a16b828db7ce383d820"
+    },
+    {
+      "path": "日报前端/src/stores/index.ts",
+      "blobSha": "27c377ed5fd25a4dd52c1f739a720e9f3b316e1d"
+    },
+    {
+      "path": "日报前端/src/stores/keepAliveNames.ts",
+      "blobSha": "981198f2f649e1c037b3601770bfbce13c51095e"
+    },
+    {
+      "path": "日报前端/src/stores/requestOldRoutes.ts",
+      "blobSha": "b14ecc24d0536d03145e8cc2b1ef55b0317a0552"
+    },
+    {
+      "path": "日报前端/src/stores/routesList.ts",
+      "blobSha": "5e3a249e0ae7701dcb623866096b155265242133"
+    },
+    {
+      "path": "日报前端/src/stores/tagsViewRoutes.ts",
+      "blobSha": "cfb3e39a004a43e68e69a39c2b106cf919f5fa21"
+    },
+    {
+      "path": "日报前端/src/stores/themeConfig.ts",
+      "blobSha": "e78153e8b89cbefd00ab479ec29d5f6e5458cb0a"
+    },
+    {
+      "path": "日报前端/src/stores/userInfo.ts",
+      "blobSha": "31627e726a1031e4098e7f53956a8e8945e5029b"
+    },
+    {
+      "path": "日报前端/src/types/axios.d.ts",
+      "blobSha": "bcd0a210f9d6ef20d776307717cdeba22d5ebf51"
+    },
+    {
+      "path": "日报前端/src/types/global.d.ts",
+      "blobSha": "27a321c89d49622f8837e5cb7dc36828860daaae"
+    },
+    {
+      "path": "日报前端/src/types/layout.d.ts",
+      "blobSha": "82904ef530608f101cd83fb47f479f5e9e71a9ef"
+    },
+    {
+      "path": "日报前端/src/types/mitt.d.ts",
+      "blobSha": "6a5088372ba70027e4a1ba3716455aedc9004b73"
+    },
+    {
+      "path": "日报前端/src/types/pinia.d.ts",
+      "blobSha": "266d8e108f4e380bc7a971d7fde89fa623b56400"
+    },
+    {
+      "path": "日报前端/src/types/views.d.ts",
+      "blobSha": "5f955c26af547b21642e77fa77f0010913abd463"
+    },
+    {
+      "path": "日报前端/src/utils/arrayOperation.ts",
+      "blobSha": "08c8c31a886350a9fed0862907cda9bf0fb0bd93"
+    },
+    {
+      "path": "日报前端/src/utils/build.ts",
+      "blobSha": "af3ae43fd67cea71af7d4691adcf40cd9460ab90"
+    },
+    {
+      "path": "日报前端/src/utils/commonFunction.ts",
+      "blobSha": "c78fe69dce349beedc7ee4e121bcf441628e1bd9"
+    },
+    {
+      "path": "日报前端/src/utils/formatTime.ts",
+      "blobSha": "56b7d951e0a11d5db3df12a5db1f35523cbdf561"
+    },
+    {
+      "path": "日报前端/src/utils/loading.ts",
+      "blobSha": "5fd020c89f349c651599907f949f50046535c4a0"
+    },
+    {
+      "path": "日报前端/src/utils/mitt.ts",
+      "blobSha": "8e73d4cbfbedaa7dde21f04459c0c889491aadf6"
+    },
+    {
+      "path": "日报前端/src/utils/openclawRibaoActions.ts",
+      "blobSha": "090bca05ac72590a22ef497357b8a475f5970572"
+    },
+    {
+      "path": "日报前端/src/utils/other.ts",
+      "blobSha": "876972ca75a555e220f7de932357dd9171ddb2bb"
+    },
+    {
+      "path": "日报前端/src/utils/request.ts",
+      "blobSha": "d88a0e63ee861dc85093b9a43339d187371f6ae0"
+    },
+    {
+      "path": "日报前端/src/utils/setFavicon.ts",
+      "blobSha": "20ae5f6f6816f930d667fb8f636e2a7b5225a7db"
+    },
+    {
+      "path": "日报前端/src/utils/setIconfont.ts",
+      "blobSha": "3525a03ab0a8bd1c33e5e7ef842bdd774a5d94c9"
+    },
+    {
+      "path": "日报前端/src/utils/storage.ts",
+      "blobSha": "fc3cbb771d42ce1d87284ca386069ee29cc57530"
+    },
+    {
+      "path": "日报前端/src/utils/theme.ts",
+      "blobSha": "398053adcf96df548f91fb190b925e72ae5ec46b"
+    },
+    {
+      "path": "日报前端/src/utils/toolsValidate.ts",
+      "blobSha": "f2cb9d6ff20eeca15cda61057d8f14d008bba08d"
+    },
+    {
+      "path": "日报前端/src/utils/watermark.ts",
+      "blobSha": "aba49e77777f7fc0b3c841f47b44fb6ca625c8c7"
+    },
+    {
+      "path": "日报前端/src/views/error/401.vue",
+      "blobSha": "bdf9b942e3ab3aff410618ba1590abfc9b6b167d"
+    },
+    {
+      "path": "日报前端/src/views/error/404.vue",
+      "blobSha": "0c1ed44d700eb9191010dbfd810ec6a31a09f167"
+    },
+    {
+      "path": "日报前端/src/views/home/index.vue",
+      "blobSha": "5052bbb2f87bfeb127c05143afbb0ec7f0a85ab7"
+    },
+    {
+      "path": "日报前端/src/views/login/changePwd.vue",
+      "blobSha": "e2a23c1eeeaf54509785e0e4d42994b5f6d0439f"
+    },
+    {
+      "path": "日报前端/src/views/login/component/LoginCreatureScene.vue",
+      "blobSha": "7c3f8497f0d22c384c978fc7a338c53b183b321d"
+    },
+    {
+      "path": "日报前端/src/views/login/component/account.vue",
+      "blobSha": "4bc2c458bf24b0e1f926722c63ca188b29d81dd9"
+    },
+    {
+      "path": "日报前端/src/views/login/index.vue",
+      "blobSha": "e5e232e062aa88899ef04649dac57c2cd777d946"
+    },
+    {
+      "path": "日报前端/src/views/make/tableDemo/reportsearch.vue",
+      "blobSha": "4102a06a18df7691c4841ae4e02e213152f371de"
+    },
+    {
+      "path": "日报前端/src/views/report/LeaveHistoryComponent.vue",
+      "blobSha": "1ba7b84516554caf39d7948044e83a493c5394fb"
+    },
+    {
+      "path": "日报前端/src/views/report/apply.vue",
+      "blobSha": "5b8fcb64e44418cc9bc1841b75647f551ce4cd4c"
+    },
+    {
+      "path": "日报前端/src/views/report/approval.vue",
+      "blobSha": "e8f0a22654d28915efe560f790f1301815d38a40"
+    },
+    {
+      "path": "日报前端/src/views/report/audit.vue",
+      "blobSha": "a84eeebd615fb970419e50ac9281d26a23d94618"
+    },
+    {
+      "path": "日报前端/src/views/report/feedback.vue",
+      "blobSha": "d08c83d0b783e68907ba747e3bd4189a30713ec6"
+    },
+    {
+      "path": "日报前端/src/views/report/history.vue",
+      "blobSha": "b56a630633f97ba1ae4657aa7ddb03979760b22b"
+    },
+    {
+      "path": "日报前端/src/views/report/jobmanage.vue",
+      "blobSha": "3b734d6aea3e9fa201b550509cdb23928240d871"
+    },
+    {
+      "path": "日报前端/src/views/report/leavehistory.vue",
+      "blobSha": "881b7128be098f1b13b22fa60214307ad20bf34a"
+    },
+    {
+      "path": "日报前端/src/views/report/list.vue",
+      "blobSha": "c96c52a662c33d1c173b10809014fa8b02ed008f"
+    },
+    {
+      "path": "日报前端/src/views/report/notifications.vue",
+      "blobSha": "8cbd08a9900d4ce9a9abe53682b9bee265bf1d94"
+    },
+    {
+      "path": "日报前端/src/views/report/personnelall.vue",
+      "blobSha": "6843cebabab0c9b26c6e655b21c6a50a9c97262a"
+    },
+    {
+      "path": "日报前端/src/views/report/personnelall2.vue",
+      "blobSha": "741ba2ff86f9e08c48c705d8c13df2dcd2c15116"
+    },
+    {
+      "path": "日报前端/src/views/report/personnelmanage.vue",
+      "blobSha": "7b416001ec2e911c508c3c16b876bfeb70bc2966"
+    },
+    {
+      "path": "日报前端/src/views/report/reimbursement.vue",
+      "blobSha": "d3a40379aa0c8addd45af9c3ed62fa5b87bc0b9a"
+    },
+    {
+      "path": "日报前端/vite.config.ts",
+      "blobSha": "32c2beff60ed756aaa15f6f553258fd22c2b98a5"
+    }
+  ]
+}

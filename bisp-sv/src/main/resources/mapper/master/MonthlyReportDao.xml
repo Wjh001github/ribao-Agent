@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.bisp.asiainfo.dao.MonthlyReportDao">
+
+    <resultMap id="MonthlyReportResultMap" type="com.bisp.asiainfo.entity.MonthlyReport">
+        <id property="id" column="id"/>
+        <result property="name" column="name"/>
+        <result property="jobNumber" column="job_number"/>
+        <result property="ntNumber" column="nt_number"/>
+        <result property="dept" column="dept"/>
+        <result property="reportCount" column="report_count"/>
+        <result property="reportDates" column="report_dates"/>
+        <result property="unReportCount" column="un_report_count"/>
+        <result property="unReportDates" column="un_report_dates"/>
+        <result property="lateCount" column="late_count"/>
+        <result property="lateDates" column="late_dates"/>
+        <result property="lateRate" column="late_rate"/>
+        <result property="lawDays" column="lay_days"/>
+        <result property="workDays" column="work_days"/>
+        <result property="recordMonth" column="record_month"/>
+    </resultMap>
+
+    <select id="updateMonthlyReport" resultMap="MonthlyReportResultMap">
+        SELECT
+            e.name,
+            e.nt_number,
+            e.job_number,
+            d.dept,
+            COUNT(r.job_date) AS report_count,
+            GROUP_CONCAT(r.job_date) AS report_dates,
+            COUNT(CASE WHEN r.job_date IS NULL AND el.nt_number IS NULL THEN 1 END) AS un_report_count,
+            GROUP_CONCAT(CASE WHEN r.job_date IS NULL AND el.nt_number IS NULL THEN s.date END ORDER BY s.date) AS un_report_dates,
+            COUNT(CASE WHEN r.job_date != DATE(r.create_time) AND el.nt_number IS NULL THEN 1 END) AS late_count,
+            GROUP_CONCAT(CASE WHEN r.job_date != DATE(r.create_time) AND el.nt_number IS NULL THEN r.job_date END ORDER BY r.job_date) AS late_dates
+        FROM
+            sys_holiday s
+            CROSS JOIN
+            employee_info e
+            INNER JOIN
+            department_position_info d ON e.post_id = d.id
+            LEFT JOIN
+            daily_work_report r ON e.nt_number = r.nt_number AND s.date = r.job_date
+            LEFT JOIN
+            employee_leave el ON e.nt_number = el.nt_number
+                                     AND el.start_date &lt;= CONCAT(s.date, ' 00:00:00')
+                                     AND el.end_date &gt;= CONCAT(s.date, ' 23:59:59')
+        WHERE
+              s.date BETWEEN #{startDate} AND #{endDate}
+          AND s.type = 'WORKDAY'
+          AND e.nt_number = #{ntNumber}
+        GROUP BY
+            e.name, e.nt_number, e.job_number, d.dept
+    </select>
+</mapper>

@@ -1,0 +1,2603 @@
+[
+  {
+    "path": "bisp-sv/pom.xml",
+    "summary": "pom",
+    "tags": "mapper,xml,sql",
+    "routes": "",
+    "symbols": "",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/pom.xml pom mapper,xml,sql"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/SpringBispApplication.java",
+    "summary": "SpringBispApplication — main",
+    "tags": "java",
+    "routes": "",
+    "symbols": "SpringBispApplication,main",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/SpringBispApplication.java SpringBispApplication — main java SpringBispApplication,main"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/AppConfig.java",
+    "summary": "AppConfig — taskScheduler",
+    "tags": "config",
+    "routes": "",
+    "symbols": "AppConfig,taskScheduler",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/config/AppConfig.java AppConfig — taskScheduler config AppConfig,taskScheduler"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/AssistantAuth.java",
+    "summary": "AssistantAuth — isValidKey, writeForbidden, isAssistantPath",
+    "tags": "java",
+    "routes": "",
+    "symbols": "AssistantAuth,isValidKey,writeForbidden,isAssistantPath",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/config/AssistantAuth.java AssistantAuth — isValidKey, writeForbidden, isAssistantPath java AssistantAuth,isValidKey,writeForbidden,isAssistantPath"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/JwtTokenFilter.java",
+    "summary": "JwtTokenFilter",
+    "tags": "java",
+    "routes": "",
+    "symbols": "JwtTokenFilter",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/config/JwtTokenFilter.java JwtTokenFilter java JwtTokenFilter"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/ScheduledTasks.java",
+    "summary": "ScheduledTasks — updateUserHabitsTask, updateHoliday",
+    "tags": "java",
+    "routes": "",
+    "symbols": "ScheduledTasks,updateUserHabitsTask,updateHoliday",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/config/ScheduledTasks.java ScheduledTasks — updateUserHabitsTask, updateHoliday java ScheduledTasks,updateUserHabitsTask,updateHoliday"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/SecurityConfig.java",
+    "summary": "SecurityConfig — passwordEncoder, authenticationManagerBean, securityContextRepository",
+    "tags": "config",
+    "routes": "",
+    "symbols": "SecurityConfig,passwordEncoder,authenticationManagerBean,securityContextRepository",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/config/SecurityConfig.java SecurityConfig — passwordEncoder, authenticationManagerBean, securityContextRepository config SecurityConfig,passwordEncoder,authenticationManagerBean,securityContextRepository"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/config/WebConfig.java",
+    "summary": "WebConfig",
+    "tags": "config",
+    "routes": "",
+    "symbols": "WebConfig",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/config/WebConfig.java WebConfig config WebConfig"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/AssistantBusinessTripController.java",
+    "summary": "AssistantBusinessTripController — /execute, /executeByAssistant, /preview, /instance/{id}",
+    "tags": "controller,rest",
+    "routes": "/execute,/executeByAssistant,/preview,/instance/{id}",
+    "symbols": "AssistantBusinessTripController,preview,execute,executeByAssistant,getInstance",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/AssistantBusinessTripController.java AssistantBusinessTripController — /execute, /executeByAssistant, /preview, /instance/{id} controller,rest /execute,/executeByAssistant,/preview,/instance/{id} AssistantBusinessTripController,preview,execute,executeByAssistant,getInstance"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/AssistantNoticeController.java",
+    "summary": "AssistantNoticeController — /publishByAssistant",
+    "tags": "controller,rest",
+    "routes": "/publishByAssistant",
+    "symbols": "AssistantNoticeController,publishByAssistant",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/AssistantNoticeController.java AssistantNoticeController — /publishByAssistant controller,rest /publishByAssistant AssistantNoticeController,publishByAssistant"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/BusinessTripController.java",
+    "summary": "BusinessTripController — /directive, /directive/active",
+    "tags": "controller,rest",
+    "routes": "/directive,/directive/active",
+    "symbols": "BusinessTripController,createDirective,getActiveDirectives",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/BusinessTripController.java BusinessTripController — /directive, /directive/active controller,rest /directive,/directive/active BusinessTripController,createDirective,getActiveDirectives"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/CreateTableController.java",
+    "summary": "CreateTableController",
+    "tags": "controller",
+    "routes": "",
+    "symbols": "CreateTableController",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/CreateTableController.java CreateTableController controller CreateTableController"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DailyReportController.java",
+    "summary": "DailyReportController — /addDailyReport, /addReview, /getReportProportion, /queryReports",
+    "tags": "controller,rest",
+    "routes": "/addDailyReport,/addReview,/getReportProportion,/queryReports,/sentimentAnalysis,/updateDailyReport,/queryLateReports,/dailyReport,/getDailyReportByDate,/getDailyReportByDateAndNt,/getDailyReportDatesByMonth,/getDailyReportDatesByMonthAndNt",
+    "symbols": "DailyReportController,sentimentAnalysis,getDailyReportDatesByMonth,getDailyReportByDate,getLowerDailyReportByStatusOneWeek,getLowerDailyReportByStatusOneMonth,addReview,addDailyReport",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DailyReportController.java DailyReportController — /addDailyReport, /addReview, /getReportProportion, /queryReports controller,rest /addDailyReport,/addReview,/getReportProportion,/queryReports,/sentimentAnalysis,/updateDailyReport,/queryLateReports,/dailyReport,/getDailyReportByDate,/getDailyReportByDateAndNt,/getDailyReportDatesByMonth,/getDailyReportDatesByMonthAndNt DailyReportController,sentimentAnalysis,getDailyReportDatesByMonth,getDailyReportByDate,getLowerDailyReportByStatusOneWeek,getLowerDailyReportByStatusOneMonth,addReview,addDailyReport"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DeepSeekAPi.java",
+    "summary": "DeepSeekAPi — /chat, /DeepSeekApi",
+    "tags": "rest",
+    "routes": "/chat,/DeepSeekApi",
+    "symbols": "DeepSeekAPi,chat",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DeepSeekAPi.java DeepSeekAPi — /chat, /DeepSeekApi rest /chat,/DeepSeekApi DeepSeekAPi,chat"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DepartmentController.java",
+    "summary": "DepartmentController — /countEmployeesByDept, /countEmployeesByDeptAndPost",
+    "tags": "controller,rest",
+    "routes": "/countEmployeesByDept,/countEmployeesByDeptAndPost",
+    "symbols": "DepartmentController,countEmployeesByDept,countEmployeesByDeptAndPost",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/DepartmentController.java DepartmentController — /countEmployeesByDept, /countEmployeesByDeptAndPost controller,rest /countEmployeesByDept,/countEmployeesByDeptAndPost DepartmentController,countEmployeesByDept,countEmployeesByDeptAndPost"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeeController.java",
+    "summary": "EmployeeController — /getAllLowers, /getByDept, /getLowers, /updateUserById",
+    "tags": "controller,rest",
+    "routes": "/getAllLowers,/getByDept,/getLowers,/updateUserById,/findPostByNtNumber,/getReviewerNameAndDeptName,/getRoleIsProjectManager,/resetPwdEmp,/employee",
+    "symbols": "EmployeeController,getReviewerNameAndDeptName,findPostByNtNumber,getEmployeeById,getEmployeeDetails,deleteEmployeeById,getEmployeesByDeptName,updateEmployeeById",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeeController.java EmployeeController — /getAllLowers, /getByDept, /getLowers, /updateUserById controller,rest /getAllLowers,/getByDept,/getLowers,/updateUserById,/findPostByNtNumber,/getReviewerNameAndDeptName,/getRoleIsProjectManager,/resetPwdEmp,/employee EmployeeController,getReviewerNameAndDeptName,findPostByNtNumber,getEmployeeById,getEmployeeDetails,deleteEmployeeById,getEmployeesByDeptName,updateEmployeeById"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeeLeaveController.java",
+    "summary": "EmployeeLeaveController — /addLeave, /approveLeave, /getAllLeaveReportByNtnumbers, /updateLeaveByNtNumber",
+    "tags": "controller,rest",
+    "routes": "/addLeave,/approveLeave,/getAllLeaveReportByNtnumbers,/updateLeaveByNtNumber,/allLeaved,/allLeaving,/countDays,/countLeaveDaysHaveHoliday,/countTotalLeaveDays,/deleteLeaveById,/getAllLeaveReport,/getAllLeaveReportByNtnumber",
+    "symbols": "EmployeeLeaveController,getAllLeaved,getAllLeaving,approveLeave,getAllLeaveReportByNtnumbers,getAllLeaveReport,addEmployeeLeave,countLeaveDaysHaveHoliday",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeeLeaveController.java EmployeeLeaveController — /addLeave, /approveLeave, /getAllLeaveReportByNtnumbers, /updateLeaveByNtNumber controller,rest /addLeave,/approveLeave,/getAllLeaveReportByNtnumbers,/updateLeaveByNtNumber,/allLeaved,/allLeaving,/countDays,/countLeaveDaysHaveHoliday,/countTotalLeaveDays,/deleteLeaveById,/getAllLeaveReport,/getAllLeaveReportByNtnumber EmployeeLeaveController,getAllLeaved,getAllLeaving,approveLeave,getAllLeaveReportByNtnumbers,getAllLeaveReport,addEmployeeLeave,countLeaveDaysHaveHoliday"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeePositionController.java",
+    "summary": "EmployeePositionController — /updateByUserName, /findPositionByUserId",
+    "tags": "controller,rest",
+    "routes": "/updateByUserName,/findPositionByUserId",
+    "symbols": "EmployeePositionController,getAll,getEmployeePositionByUserId,updateEmployee",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/EmployeePositionController.java EmployeePositionController — /updateByUserName, /findPositionByUserId controller,rest /updateByUserName,/findPositionByUserId EmployeePositionController,getAll,getEmployeePositionByUserId,updateEmployee"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/LapController.java",
+    "summary": "LapController — /delete/{lapId}, /getntNumber",
+    "tags": "controller,rest",
+    "routes": "/delete/{lapId},/getntNumber",
+    "symbols": "LapController,getntNumber,getAll,add,delete,update,get,getAllWithReviewerName",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/LapController.java LapController — /delete/{lapId}, /getntNumber controller,rest /delete/{lapId},/getntNumber LapController,getntNumber,getAll,add,delete,update,get,getAllWithReviewerName"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/LoginController.java",
+    "summary": "LoginController — /doLogin",
+    "tags": "controller,rest",
+    "routes": "/doLogin",
+    "symbols": "LoginController,login,updatePassword,validatePassword",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/LoginController.java LoginController — /doLogin controller,rest /doLogin LoginController,login,updatePassword,validatePassword"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/NotificationController.java",
+    "summary": "NotificationController — /addComment, /addNotice, /deleteComment/{id}, /deleteNotice/{id}",
+    "tags": "controller,rest",
+    "routes": "/addComment,/addNotice,/deleteComment/{id},/deleteNotice/{id},/getCommentsByNotificationId/{id},/markAsRead,/updateNotice,/getAllNotifications",
+    "symbols": "NotificationController,addNotice,getAllNotifications,markAsRead,updateNotice,deleteNotice,addComment,getCommentsByNotificationId",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/NotificationController.java NotificationController — /addComment, /addNotice, /deleteComment/{id}, /deleteNotice/{id} controller,rest /addComment,/addNotice,/deleteComment/{id},/deleteNotice/{id},/getCommentsByNotificationId/{id},/markAsRead,/updateNotice,/getAllNotifications NotificationController,addNotice,getAllNotifications,markAsRead,updateNotice,deleteNotice,addComment,getCommentsByNotificationId"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/PositionController.java",
+    "summary": "PositionController — /changePositionById, /getPositionByNtNumber",
+    "tags": "controller,rest",
+    "routes": "/changePositionById,/getPositionByNtNumber",
+    "symbols": "PositionController,getPositionByName,updatePositionById",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/PositionController.java PositionController — /changePositionById, /getPositionByNtNumber controller,rest /changePositionById,/getPositionByNtNumber PositionController,getPositionByName,updatePositionById"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/PositionPlansController.java",
+    "summary": "PositionPlansController — /addClassify, /getClassifyList, /getClassifyTree, /positionPlans",
+    "tags": "controller,rest",
+    "routes": "/addClassify,/getClassifyList,/getClassifyTree,/positionPlans",
+    "symbols": "PositionPlansController,getclassifyListByNt,getClassifyTree,addClassify",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/PositionPlansController.java PositionPlansController — /addClassify, /getClassifyList, /getClassifyTree, /positionPlans controller,rest /addClassify,/getClassifyList,/getClassifyTree,/positionPlans PositionPlansController,getclassifyListByNt,getClassifyTree,addClassify"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/ProblemFeedbackController.java",
+    "summary": "ProblemFeedbackController — /handle/{id}, /submit, /canAccess, /list",
+    "tags": "controller,rest",
+    "routes": "/handle/{id},/submit,/canAccess,/list",
+    "symbols": "ProblemFeedbackController,canAccess,list,submit,handle",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/ProblemFeedbackController.java ProblemFeedbackController — /handle/{id}, /submit, /canAccess, /list controller,rest /handle/{id},/submit,/canAccess,/list ProblemFeedbackController,canAccess,list,submit,handle"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/ReportReminderTask.java",
+    "summary": "ReportReminderTask",
+    "tags": "java",
+    "routes": "",
+    "symbols": "ReportReminderTask",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/ReportReminderTask.java ReportReminderTask java ReportReminderTask"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/RoleController.java",
+    "summary": "RoleController — /getRoleByNtNumber",
+    "tags": "controller,rest",
+    "routes": "/getRoleByNtNumber",
+    "symbols": "RoleController,getRoleByNtNumber",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/controller/RoleController.java RoleController — /getRoleByNtNumber controller,rest /getRoleByNtNumber RoleController,getRoleByNtNumber"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/BusinessTripDirectiveDao.java",
+    "summary": "BusinessTripDirectiveDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "BusinessTripDirectiveDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/BusinessTripDirectiveDao.java BusinessTripDirectiveDao dao BusinessTripDirectiveDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/BusinessTripInstanceDao.java",
+    "summary": "BusinessTripInstanceDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "BusinessTripInstanceDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/BusinessTripInstanceDao.java BusinessTripInstanceDao dao BusinessTripInstanceDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/ClassifyTreeDao.java",
+    "summary": "ClassifyTreeDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "ClassifyTreeDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/ClassifyTreeDao.java ClassifyTreeDao dao ClassifyTreeDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DailyReportDao.java",
+    "summary": "DailyReportDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "DailyReportDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DailyReportDao.java DailyReportDao dao DailyReportDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DailyWorkDetailDao.java",
+    "summary": "DailyWorkDetailDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "DailyWorkDetailDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DailyWorkDetailDao.java DailyWorkDetailDao dao DailyWorkDetailDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DepartmentPositionDao.java",
+    "summary": "DepartmentPositionDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "DepartmentPositionDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/DepartmentPositionDao.java DepartmentPositionDao dao DepartmentPositionDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeeDao.java",
+    "summary": "EmployeeDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "EmployeeDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeeDao.java EmployeeDao dao EmployeeDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeeLeaveDao.java",
+    "summary": "EmployeeLeaveDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "EmployeeLeaveDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeeLeaveDao.java EmployeeLeaveDao dao EmployeeLeaveDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeePositionDao.java",
+    "summary": "EmployeePositionDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "EmployeePositionDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/EmployeePositionDao.java EmployeePositionDao dao EmployeePositionDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/LapDao.java",
+    "summary": "LapDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "LapDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/LapDao.java LapDao dao LapDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/MonthlyReportDao.java",
+    "summary": "MonthlyReportDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "MonthlyReportDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/MonthlyReportDao.java MonthlyReportDao dao MonthlyReportDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/NotificationDao.java",
+    "summary": "NotificationDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "NotificationDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/NotificationDao.java NotificationDao dao NotificationDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/PositionPlanDao.java",
+    "summary": "PositionPlanDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "PositionPlanDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/PositionPlanDao.java PositionPlanDao dao PositionPlanDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/ProblemFeedbackDao.java",
+    "summary": "ProblemFeedbackDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "ProblemFeedbackDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/ProblemFeedbackDao.java ProblemFeedbackDao dao ProblemFeedbackDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/RibaoAssistantAuditLogDao.java",
+    "summary": "RibaoAssistantAuditLogDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "RibaoAssistantAuditLogDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/RibaoAssistantAuditLogDao.java RibaoAssistantAuditLogDao dao RibaoAssistantAuditLogDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/RoleDao.java",
+    "summary": "RoleDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "RoleDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/RoleDao.java RoleDao dao RoleDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/SysConfigDao.java",
+    "summary": "SysConfigDao",
+    "tags": "dao,config",
+    "routes": "",
+    "symbols": "SysConfigDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/SysConfigDao.java SysConfigDao dao,config SysConfigDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/SysHolidayDao.java",
+    "summary": "SysHolidayDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "SysHolidayDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/SysHolidayDao.java SysHolidayDao dao SysHolidayDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/UserHabitDao.java",
+    "summary": "UserHabitDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "UserHabitDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/UserHabitDao.java UserHabitDao dao UserHabitDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/WorkDao.java",
+    "summary": "WorkDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "WorkDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/dao/WorkDao.java WorkDao dao WorkDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/BusinessTripDirective.java",
+    "summary": "BusinessTripDirective",
+    "tags": "java",
+    "routes": "",
+    "symbols": "BusinessTripDirective",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/BusinessTripDirective.java BusinessTripDirective java BusinessTripDirective"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/BusinessTripInstance.java",
+    "summary": "BusinessTripInstance",
+    "tags": "java",
+    "routes": "",
+    "symbols": "BusinessTripInstance",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/BusinessTripInstance.java BusinessTripInstance java BusinessTripInstance"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/ClassifyTree.java",
+    "summary": "ClassifyTree",
+    "tags": "java",
+    "routes": "",
+    "symbols": "ClassifyTree",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/ClassifyTree.java ClassifyTree java ClassifyTree"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DailyReport.java",
+    "summary": "DailyReport",
+    "tags": "java",
+    "routes": "",
+    "symbols": "DailyReport",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DailyReport.java DailyReport java DailyReport"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DailyWorkDetail.java",
+    "summary": "DailyWorkDetail",
+    "tags": "java",
+    "routes": "",
+    "symbols": "DailyWorkDetail",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DailyWorkDetail.java DailyWorkDetail java DailyWorkDetail"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DepartmentPosition.java",
+    "summary": "DepartmentPosition",
+    "tags": "java",
+    "routes": "",
+    "symbols": "DepartmentPosition",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/DepartmentPosition.java DepartmentPosition java DepartmentPosition"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Employee.java",
+    "summary": "Employee",
+    "tags": "java",
+    "routes": "",
+    "symbols": "Employee",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Employee.java Employee java Employee"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/EmployeeLeave.java",
+    "summary": "EmployeeLeave",
+    "tags": "java",
+    "routes": "",
+    "symbols": "EmployeeLeave",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/EmployeeLeave.java EmployeeLeave java EmployeeLeave"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/EmployeePosition.java",
+    "summary": "EmployeePosition",
+    "tags": "java",
+    "routes": "",
+    "symbols": "EmployeePosition",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/EmployeePosition.java EmployeePosition java EmployeePosition"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/LapInfo.java",
+    "summary": "LapInfo — getLapStateDescription",
+    "tags": "java",
+    "routes": "",
+    "symbols": "LapInfo,getLapStateDescription",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/LapInfo.java LapInfo — getLapStateDescription java LapInfo,getLapStateDescription"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/MonthlyReport.java",
+    "summary": "MonthlyReport",
+    "tags": "java",
+    "routes": "",
+    "symbols": "MonthlyReport",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/MonthlyReport.java MonthlyReport java MonthlyReport"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Notification.java",
+    "summary": "Notification",
+    "tags": "java",
+    "routes": "",
+    "symbols": "Notification",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Notification.java Notification java Notification"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/NotificationComment.java",
+    "summary": "NotificationComment",
+    "tags": "java",
+    "routes": "",
+    "symbols": "NotificationComment",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/NotificationComment.java NotificationComment java NotificationComment"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/NotificationReadStatus.java",
+    "summary": "NotificationReadStatus",
+    "tags": "java",
+    "routes": "",
+    "symbols": "NotificationReadStatus",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/NotificationReadStatus.java NotificationReadStatus java NotificationReadStatus"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/OverlapPeriod.java",
+    "summary": "OverlapPeriod — getStartDate, setStartDate, getEndDate",
+    "tags": "java",
+    "routes": "",
+    "symbols": "OverlapPeriod,getStartDate,setStartDate,getEndDate,setEndDate",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/OverlapPeriod.java OverlapPeriod — getStartDate, setStartDate, getEndDate java OverlapPeriod,getStartDate,setStartDate,getEndDate,setEndDate"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/PositionPlan.java",
+    "summary": "PositionPlan",
+    "tags": "java",
+    "routes": "",
+    "symbols": "PositionPlan",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/PositionPlan.java PositionPlan java PositionPlan"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/PostSchemeWordContent.java",
+    "summary": "PostSchemeWordContent",
+    "tags": "java",
+    "routes": "",
+    "symbols": "PostSchemeWordContent",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/PostSchemeWordContent.java PostSchemeWordContent java PostSchemeWordContent"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/ProblemFeedback.java",
+    "summary": "ProblemFeedback",
+    "tags": "java",
+    "routes": "",
+    "symbols": "ProblemFeedback",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/ProblemFeedback.java ProblemFeedback java ProblemFeedback"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/RibaoAssistantAuditLog.java",
+    "summary": "RibaoAssistantAuditLog",
+    "tags": "java",
+    "routes": "",
+    "symbols": "RibaoAssistantAuditLog",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/RibaoAssistantAuditLog.java RibaoAssistantAuditLog java RibaoAssistantAuditLog"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Role.java",
+    "summary": "Role",
+    "tags": "java",
+    "routes": "",
+    "symbols": "Role",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/Role.java Role java Role"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/SysConfig.java",
+    "summary": "SysConfig",
+    "tags": "config",
+    "routes": "",
+    "symbols": "SysConfig",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/SysConfig.java SysConfig config SysConfig"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/SysHoliday.java",
+    "summary": "SysHoliday",
+    "tags": "java",
+    "routes": "",
+    "symbols": "SysHoliday",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/SysHoliday.java SysHoliday java SysHoliday"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/UserHabit.java",
+    "summary": "UserHabit",
+    "tags": "java",
+    "routes": "",
+    "symbols": "UserHabit",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/UserHabit.java UserHabit java UserHabit"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/WorkOrder.java",
+    "summary": "WorkOrder",
+    "tags": "java",
+    "routes": "",
+    "symbols": "WorkOrder",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/WorkOrder.java WorkOrder java WorkOrder"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/EmployeeRequestDto.java",
+    "summary": "EmployeeRequestDto",
+    "tags": "entity",
+    "routes": "",
+    "symbols": "EmployeeRequestDto",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/EmployeeRequestDto.java EmployeeRequestDto entity EmployeeRequestDto"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/LoginRequestDto.java",
+    "summary": "LoginRequestDto",
+    "tags": "entity",
+    "routes": "",
+    "symbols": "LoginRequestDto",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/LoginRequestDto.java LoginRequestDto entity LoginRequestDto"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/PageResult.java",
+    "summary": "PageResult — getList, setList, getTotal",
+    "tags": "java",
+    "routes": "",
+    "symbols": "PageResult,getList,setList,getTotal,setTotal",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/PageResult.java PageResult — getList, setList, getTotal java PageResult,getList,setList,getTotal,setTotal"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/ReportRequestDto.java",
+    "summary": "ReportRequestDto",
+    "tags": "entity",
+    "routes": "",
+    "symbols": "ReportRequestDto",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/request/ReportRequestDto.java ReportRequestDto entity ReportRequestDto"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/DailyReportVO.java",
+    "summary": "DailyReportVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "DailyReportVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/DailyReportVO.java DailyReportVO java DailyReportVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/DeptDailyReportVO.java",
+    "summary": "DeptDailyReportVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "DeptDailyReportVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/DeptDailyReportVO.java DeptDailyReportVO java DeptDailyReportVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/EmployeeShowVo.java",
+    "summary": "EmployeeShowVo",
+    "tags": "java",
+    "routes": "",
+    "symbols": "EmployeeShowVo",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/EmployeeShowVo.java EmployeeShowVo java EmployeeShowVo"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/EmployeeVO.java",
+    "summary": "EmployeeVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "EmployeeVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/EmployeeVO.java EmployeeVO java EmployeeVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/LowerReportVO.java",
+    "summary": "LowerReportVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "LowerReportVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/LowerReportVO.java LowerReportVO java LowerReportVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/PositionPlanTreeVO.java",
+    "summary": "PositionPlanTreeVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "PositionPlanTreeVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/PositionPlanTreeVO.java PositionPlanTreeVO java PositionPlanTreeVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/PositionPlanVO.java",
+    "summary": "PositionPlanVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "PositionPlanVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/PositionPlanVO.java PositionPlanVO java PositionPlanVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/ReportedSum.java",
+    "summary": "ReportedSum",
+    "tags": "java",
+    "routes": "",
+    "symbols": "ReportedSum",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/ReportedSum.java ReportedSum java ReportedSum"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/TotalReportSumVO.java",
+    "summary": "TotalReportSumVO",
+    "tags": "java",
+    "routes": "",
+    "symbols": "TotalReportSumVO",
+    "shard": "entity",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/entity/vo/TotalReportSumVO.java TotalReportSumVO java TotalReportSumVO"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/BusinessTripService.java",
+    "summary": "BusinessTripService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "BusinessTripService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/BusinessTripService.java BusinessTripService service BusinessTripService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ClassifyTreeService.java",
+    "summary": "ClassifyTreeService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ClassifyTreeService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ClassifyTreeService.java ClassifyTreeService service ClassifyTreeService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DailyReportService.java",
+    "summary": "DailyReportService — getDailyReportByDate, getDailyReportOneWeek, getReportBySort",
+    "tags": "service",
+    "routes": "",
+    "symbols": "DailyReportService,getDailyReportByDate,getDailyReportOneWeek,getReportBySort,getDailyReportDatesByMonth,getLowerDailyReportWeek,getLowerDailyReportMonth,toReview",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DailyReportService.java DailyReportService — getDailyReportByDate, getDailyReportOneWeek, getReportBySort service DailyReportService,getDailyReportByDate,getDailyReportOneWeek,getReportBySort,getDailyReportDatesByMonth,getLowerDailyReportWeek,getLowerDailyReportMonth,toReview"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DailyWorkDetailService.java",
+    "summary": "DailyWorkDetailService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "DailyWorkDetailService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DailyWorkDetailService.java DailyWorkDetailService service DailyWorkDetailService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DepartmentService.java",
+    "summary": "DepartmentService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "DepartmentService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/DepartmentService.java DepartmentService service DepartmentService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeeLeaveService.java",
+    "summary": "EmployeeLeaveService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "EmployeeLeaveService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeeLeaveService.java EmployeeLeaveService service EmployeeLeaveService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeePositionService.java",
+    "summary": "EmployeePositionService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "EmployeePositionService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeePositionService.java EmployeePositionService service EmployeePositionService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeeService.java",
+    "summary": "EmployeeService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "EmployeeService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/EmployeeService.java EmployeeService service EmployeeService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/LapService.java",
+    "summary": "LapService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "LapService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/LapService.java LapService service LapService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/LoginService.java",
+    "summary": "LoginService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "LoginService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/LoginService.java LoginService service LoginService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/MonthlyReportService.java",
+    "summary": "MonthlyReportService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "MonthlyReportService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/MonthlyReportService.java MonthlyReportService service MonthlyReportService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/NotificationService.java",
+    "summary": "NotificationService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "NotificationService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/NotificationService.java NotificationService service NotificationService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/PositionPlansService.java",
+    "summary": "PositionPlansService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "PositionPlansService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/PositionPlansService.java PositionPlansService service PositionPlansService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ProblemFeedbackService.java",
+    "summary": "ProblemFeedbackService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ProblemFeedbackService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ProblemFeedbackService.java ProblemFeedbackService service ProblemFeedbackService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ReportService.java",
+    "summary": "ReportService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ReportService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/ReportService.java ReportService service ReportService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/RoleService.java",
+    "summary": "RoleService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "RoleService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/RoleService.java RoleService service RoleService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/SysHolidayService.java",
+    "summary": "SysHolidayService — saveHoliday",
+    "tags": "service",
+    "routes": "",
+    "symbols": "SysHolidayService,saveHoliday",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/SysHolidayService.java SysHolidayService — saveHoliday service SysHolidayService,saveHoliday"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/UserHabitService.java",
+    "summary": "UserHabitService — updateUserHabits",
+    "tags": "service",
+    "routes": "",
+    "symbols": "UserHabitService,updateUserHabits",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/UserHabitService.java UserHabitService — updateUserHabits service UserHabitService,updateUserHabits"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/WorkService.java",
+    "summary": "WorkService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "WorkService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/WorkService.java WorkService service WorkService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/BusinessTripServiceImpl.java",
+    "summary": "BusinessTripServiceImpl — createDirective, getActiveDirectives, preview",
+    "tags": "service",
+    "routes": "",
+    "symbols": "BusinessTripServiceImpl,createDirective,getActiveDirectives,preview,execute,getInstance",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/BusinessTripServiceImpl.java BusinessTripServiceImpl — createDirective, getActiveDirectives, preview service BusinessTripServiceImpl,createDirective,getActiveDirectives,preview,execute,getInstance"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ClassifyTreeServiceImpl.java",
+    "summary": "ClassifyTreeServiceImpl — getTree",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ClassifyTreeServiceImpl,getTree",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ClassifyTreeServiceImpl.java ClassifyTreeServiceImpl — getTree service ClassifyTreeServiceImpl,getTree"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DailyReportServiceImpl.java",
+    "summary": "DailyReportServiceImpl — getDailyReportByDate, getDailyReportOneWeek, getReportBySort",
+    "tags": "service",
+    "routes": "",
+    "symbols": "DailyReportServiceImpl,getDailyReportByDate,getDailyReportOneWeek,getReportBySort,getDailyReportDatesByMonth,getLowerDailyReportWeek,getLowerDailyReportMonth,getReportWeek",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DailyReportServiceImpl.java DailyReportServiceImpl — getDailyReportByDate, getDailyReportOneWeek, getReportBySort service DailyReportServiceImpl,getDailyReportByDate,getDailyReportOneWeek,getReportBySort,getDailyReportDatesByMonth,getLowerDailyReportWeek,getLowerDailyReportMonth,getReportWeek"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DailyWorkDetailServiceImpl.java",
+    "summary": "DailyWorkDetailServiceImpl",
+    "tags": "service",
+    "routes": "",
+    "symbols": "DailyWorkDetailServiceImpl",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DailyWorkDetailServiceImpl.java DailyWorkDetailServiceImpl service DailyWorkDetailServiceImpl"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DepartmentPositionServiceImpl.java",
+    "summary": "DepartmentPositionServiceImpl — countEmployeesByDept, countEmployeesByDeptAndPostWithPage, countEmployeesByDeptAndPostTotal",
+    "tags": "service",
+    "routes": "",
+    "symbols": "DepartmentPositionServiceImpl,countEmployeesByDept,countEmployeesByDeptAndPostWithPage,countEmployeesByDeptAndPostTotal,getOne",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/DepartmentPositionServiceImpl.java DepartmentPositionServiceImpl — countEmployeesByDept, countEmployeesByDeptAndPostWithPage, countEmployeesByDeptAndPostTotal service DepartmentPositionServiceImpl,countEmployeesByDept,countEmployeesByDeptAndPostWithPage,countEmployeesByDeptAndPostTotal,getOne"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeeLeaveServiceImpl.java",
+    "summary": "EmployeeLeaveServiceImpl — approveLeave, addEmployeeLeave, deleteLeaveByEmpId",
+    "tags": "service",
+    "routes": "",
+    "symbols": "EmployeeLeaveServiceImpl,approveLeave,addEmployeeLeave,deleteLeaveByEmpId,countLeaveDaysHaveHoliday,getAllLeaveByNtNumber,getLeaveRecordsByNtNumberAndDateRange,countTotalDays",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeeLeaveServiceImpl.java EmployeeLeaveServiceImpl — approveLeave, addEmployeeLeave, deleteLeaveByEmpId service EmployeeLeaveServiceImpl,approveLeave,addEmployeeLeave,deleteLeaveByEmpId,countLeaveDaysHaveHoliday,getAllLeaveByNtNumber,getLeaveRecordsByNtNumberAndDateRange,countTotalDays"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeePositionServiceImpl.java",
+    "summary": "EmployeePositionServiceImpl — getEmployeePositionByUserId, deleteEmployee, updateEmployeePosition",
+    "tags": "service",
+    "routes": "",
+    "symbols": "EmployeePositionServiceImpl,getEmployeePositionByUserId,deleteEmployee,updateEmployeePosition,getPositionByPostId,getPostByPostId",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeePositionServiceImpl.java EmployeePositionServiceImpl — getEmployeePositionByUserId, deleteEmployee, updateEmployeePosition service EmployeePositionServiceImpl,getEmployeePositionByUserId,deleteEmployee,updateEmployeePosition,getPositionByPostId,getPostByPostId"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeeServiceImpl.java",
+    "summary": "EmployeeServiceImpl — getEmployeeByNtAndPws, getEmployeeByNt, getOne",
+    "tags": "service",
+    "routes": "",
+    "symbols": "EmployeeServiceImpl,getEmployeeByNtAndPws,getEmployeeByNt,getOne,updateEmployee,addEmployee,getLowers,getEmployeesByDeptName",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/EmployeeServiceImpl.java EmployeeServiceImpl — getEmployeeByNtAndPws, getEmployeeByNt, getOne service EmployeeServiceImpl,getEmployeeByNtAndPws,getEmployeeByNt,getOne,updateEmployee,addEmployee,getLowers,getEmployeesByDeptName"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/LapServiceImpl.java",
+    "summary": "LapServiceImpl — add, delete, update",
+    "tags": "service",
+    "routes": "",
+    "symbols": "LapServiceImpl,add,delete,update,get,getAll,getAllWithReviewerName,getAllWithReviewerNameAndDept",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/LapServiceImpl.java LapServiceImpl — add, delete, update service LapServiceImpl,add,delete,update,get,getAll,getAllWithReviewerName,getAllWithReviewerNameAndDept"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/LoginServiceImpl.java",
+    "summary": "LoginServiceImpl — login, updatePassword",
+    "tags": "service",
+    "routes": "",
+    "symbols": "LoginServiceImpl,login,updatePassword",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/LoginServiceImpl.java LoginServiceImpl — login, updatePassword service LoginServiceImpl,login,updatePassword"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/MonthlyReportServiceImpl.java",
+    "summary": "MonthlyReportServiceImpl — updateMonthlyReport",
+    "tags": "service",
+    "routes": "",
+    "symbols": "MonthlyReportServiceImpl,updateMonthlyReport",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/MonthlyReportServiceImpl.java MonthlyReportServiceImpl — updateMonthlyReport service MonthlyReportServiceImpl,updateMonthlyReport"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/MyUserDetailsService.java",
+    "summary": "MyUserDetailsService — loadUserByUsername",
+    "tags": "service",
+    "routes": "",
+    "symbols": "MyUserDetailsService,loadUserByUsername",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/MyUserDetailsService.java MyUserDetailsService — loadUserByUsername service MyUserDetailsService,loadUserByUsername"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/NotificationServiceImpl.java",
+    "summary": "NotificationServiceImpl — addNotification, getAllNotifications, getAllNotificationsForUser",
+    "tags": "service",
+    "routes": "",
+    "symbols": "NotificationServiceImpl,addNotification,getAllNotifications,getAllNotificationsForUser,markAsRead,markAsReadBatch,countUnreadForUser,updateNotification",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/NotificationServiceImpl.java NotificationServiceImpl — addNotification, getAllNotifications, getAllNotificationsForUser service NotificationServiceImpl,addNotification,getAllNotifications,getAllNotificationsForUser,markAsRead,markAsReadBatch,countUnreadForUser,updateNotification"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/PositionPlansServiceImpl.java",
+    "summary": "PositionPlansServiceImpl — getPostPlanByPostId, getclassifyListByNt, getclassifyListByNtContainsHabits",
+    "tags": "service",
+    "routes": "",
+    "symbols": "PositionPlansServiceImpl,getPostPlanByPostId,getclassifyListByNt,getclassifyListByNtContainsHabits,addClassify,getClassifyStringOnDay",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/PositionPlansServiceImpl.java PositionPlansServiceImpl — getPostPlanByPostId, getclassifyListByNt, getclassifyListByNtContainsHabits service PositionPlansServiceImpl,getPostPlanByPostId,getclassifyListByNt,getclassifyListByNtContainsHabits,addClassify,getClassifyStringOnDay"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ProblemFeedbackServiceImpl.java",
+    "summary": "ProblemFeedbackServiceImpl — canAccessSupervisorView, listVisible, submit",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ProblemFeedbackServiceImpl,canAccessSupervisorView,listVisible,submit,markHandled",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ProblemFeedbackServiceImpl.java ProblemFeedbackServiceImpl — canAccessSupervisorView, listVisible, submit service ProblemFeedbackServiceImpl,canAccessSupervisorView,listVisible,submit,markHandled"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ReportServiceImpl.java",
+    "summary": "ReportServiceImpl",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ReportServiceImpl",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/ReportServiceImpl.java ReportServiceImpl service ReportServiceImpl"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/RoleServiceImpl.java",
+    "summary": "RoleServiceImpl — getRoleByNtNumber",
+    "tags": "service",
+    "routes": "",
+    "symbols": "RoleServiceImpl,getRoleByNtNumber",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/RoleServiceImpl.java RoleServiceImpl — getRoleByNtNumber service RoleServiceImpl,getRoleByNtNumber"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/SysHolidayServiceImpl.java",
+    "summary": "SysHolidayServiceImpl — getHolidayByDates, getWorkDays, saveHoliday",
+    "tags": "service",
+    "routes": "",
+    "symbols": "SysHolidayServiceImpl,getHolidayByDates,getWorkDays,saveHoliday",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/SysHolidayServiceImpl.java SysHolidayServiceImpl — getHolidayByDates, getWorkDays, saveHoliday service SysHolidayServiceImpl,getHolidayByDates,getWorkDays,saveHoliday"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/UserHabitServiceImpl.java",
+    "summary": "UserHabitServiceImpl — updateUserHabits",
+    "tags": "service",
+    "routes": "",
+    "symbols": "UserHabitServiceImpl,updateUserHabits",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/UserHabitServiceImpl.java UserHabitServiceImpl — updateUserHabits service UserHabitServiceImpl,updateUserHabits"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/WorkServiceImpl.java",
+    "summary": "WorkServiceImpl",
+    "tags": "service",
+    "routes": "",
+    "symbols": "WorkServiceImpl",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/service/impl/WorkServiceImpl.java WorkServiceImpl service WorkServiceImpl"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/JwtInterceptor.java",
+    "summary": "JwtInterceptor",
+    "tags": "java",
+    "routes": "",
+    "symbols": "JwtInterceptor",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/util/JwtInterceptor.java JwtInterceptor java JwtInterceptor"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/PasswordUtils.java",
+    "summary": "PasswordUtils — md5Encrypt",
+    "tags": "java",
+    "routes": "",
+    "symbols": "PasswordUtils,md5Encrypt",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/util/PasswordUtils.java PasswordUtils — md5Encrypt java PasswordUtils,md5Encrypt"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/TokenUtils.java",
+    "summary": "TokenUtils — generateToken, validateToken",
+    "tags": "java",
+    "routes": "",
+    "symbols": "TokenUtils,generateToken,validateToken",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/util/TokenUtils.java TokenUtils — generateToken, validateToken java TokenUtils,generateToken,validateToken"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/asiainfo/util/UserInfo.java",
+    "summary": "UserInfo — setCurrentUser, getCurrentUser, clearCurrentUser",
+    "tags": "java",
+    "routes": "",
+    "symbols": "UserInfo,setCurrentUser,getCurrentUser,clearCurrentUser",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/asiainfo/util/UserInfo.java UserInfo — setCurrentUser, getCurrentUser, clearCurrentUser java UserInfo,setCurrentUser,getCurrentUser,clearCurrentUser"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/annotation/RemoteLog.java",
+    "summary": "RemoteLog — type",
+    "tags": "java",
+    "routes": "",
+    "symbols": "RemoteLog,type",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/annotation/RemoteLog.java RemoteLog — type java RemoteLog,type"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/aspectj/RemoteLogAspect.java",
+    "summary": "RemoteLogAspect — pointCut, aroundServe, isFilterObject",
+    "tags": "java",
+    "routes": "",
+    "symbols": "RemoteLogAspect,pointCut,aroundServe,isFilterObject",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/aspectj/RemoteLogAspect.java RemoteLogAspect — pointCut, aroundServe, isFilterObject java RemoteLogAspect,pointCut,aroundServe,isFilterObject"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/config/RuoYiConfig.java",
+    "summary": "RuoYiConfig — getName, setName, getVersion",
+    "tags": "config",
+    "routes": "",
+    "symbols": "RuoYiConfig,getName,setName,getVersion,setVersion,getCopyrightYear,setCopyrightYear,isDemoEnabled",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/config/RuoYiConfig.java RuoYiConfig — getName, setName, getVersion config RuoYiConfig,getName,setName,getVersion,setVersion,getCopyrightYear,setCopyrightYear,isDemoEnabled"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/config/XxlJobConfig.java",
+    "summary": "XxlJobConfig",
+    "tags": "config",
+    "routes": "",
+    "symbols": "XxlJobConfig",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/config/XxlJobConfig.java XxlJobConfig config XxlJobConfig"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/constant/Constants.java",
+    "summary": "Constants",
+    "tags": "java",
+    "routes": "",
+    "symbols": "Constants",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/constant/Constants.java Constants java Constants"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/constant/HttpStatus.java",
+    "summary": "HttpStatus",
+    "tags": "java",
+    "routes": "",
+    "symbols": "HttpStatus",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/constant/HttpStatus.java HttpStatus java HttpStatus"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/controller/UnsubmittedReportJobHandler.java",
+    "summary": "UnsubmittedReportJobHandler",
+    "tags": "java",
+    "routes": "",
+    "symbols": "UnsubmittedReportJobHandler",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/controller/UnsubmittedReportJobHandler.java UnsubmittedReportJobHandler java UnsubmittedReportJobHandler"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/domain/AjaxResult.java",
+    "summary": "AjaxResult — success, error",
+    "tags": "java",
+    "routes": "",
+    "symbols": "AjaxResult,success,error",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/domain/AjaxResult.java AjaxResult — success, error java AjaxResult,success,error"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/redis/LocalAndRedisCacheService.java",
+    "summary": "LocalAndRedisCacheService — get",
+    "tags": "service",
+    "routes": "",
+    "symbols": "LocalAndRedisCacheService,get",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/redis/LocalAndRedisCacheService.java LocalAndRedisCacheService — get service LocalAndRedisCacheService,get"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/redis/RedisCache.java",
+    "summary": "RedisCache — setCacheObject, expire, getCacheObject",
+    "tags": "java",
+    "routes": "",
+    "symbols": "RedisCache,setCacheObject,expire,getCacheObject,deleteObject,setCacheList,getCacheList,setCacheSet",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/redis/RedisCache.java RedisCache — setCacheObject, expire, getCacheObject java RedisCache,setCacheObject,expire,getCacheObject,deleteObject,setCacheList,getCacheList,setCacheSet"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/text/CharsetKit.java",
+    "summary": "CharsetKit — charset, convert, systemCharset",
+    "tags": "java",
+    "routes": "",
+    "symbols": "CharsetKit,charset,convert,systemCharset",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/text/CharsetKit.java CharsetKit — charset, convert, systemCharset java CharsetKit,charset,convert,systemCharset"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/text/Convert.java",
+    "summary": "Convert — toStr, toChar, toByte",
+    "tags": "java",
+    "routes": "",
+    "symbols": "Convert,toStr,toChar,toByte,toShort,toNumber,toInt,toIntArray",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/text/Convert.java Convert — toStr, toChar, toByte java Convert,toStr,toChar,toByte,toShort,toNumber,toInt,toIntArray"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/core/text/StrFormatter.java",
+    "summary": "StrFormatter — format",
+    "tags": "java",
+    "routes": "",
+    "symbols": "StrFormatter,format",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/core/text/StrFormatter.java StrFormatter — format java StrFormatter,format"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/filter/RepeatableFilter.java",
+    "summary": "RepeatableFilter — init, doFilter, destroy",
+    "tags": "java",
+    "routes": "",
+    "symbols": "RepeatableFilter,init,doFilter,destroy",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/filter/RepeatableFilter.java RepeatableFilter — init, doFilter, destroy java RepeatableFilter,init,doFilter,destroy"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/filter/RepeatedlyRequestWrapper.java",
+    "summary": "RepeatedlyRequestWrapper — getReader, getInputStream, read",
+    "tags": "java",
+    "routes": "",
+    "symbols": "RepeatedlyRequestWrapper,getReader,getInputStream,read,available,isFinished,isReady,setReadListener",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/filter/RepeatedlyRequestWrapper.java RepeatedlyRequestWrapper — getReader, getInputStream, read java RepeatedlyRequestWrapper,getReader,getInputStream,read,available,isFinished,isReady,setReadListener"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/utils/StringUtil.java",
+    "summary": "StringUtil — nvl, isEmpty, isNotEmpty",
+    "tags": "java",
+    "routes": "",
+    "symbols": "StringUtil,nvl,isEmpty,isNotEmpty,isNull,isNotNull,isArray,trim",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/utils/StringUtil.java StringUtil — nvl, isEmpty, isNotEmpty java StringUtil,nvl,isEmpty,isNotEmpty,isNull,isNotNull,isArray,trim"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/utils/http/HttpHelper.java",
+    "summary": "HttpHelper — getBodyString",
+    "tags": "java",
+    "routes": "",
+    "symbols": "HttpHelper,getBodyString",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/utils/http/HttpHelper.java HttpHelper — getBodyString java HttpHelper,getBodyString"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/base/utils/spring/SpringUtils.java",
+    "summary": "SpringUtils — postProcessBeanFactory, setApplicationContext, getBean",
+    "tags": "java",
+    "routes": "",
+    "symbols": "SpringUtils,postProcessBeanFactory,setApplicationContext,getBean,containsBean,isSingleton,getAliases,getAopProxy",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/base/utils/spring/SpringUtils.java SpringUtils — postProcessBeanFactory, setApplicationContext, getBean java SpringUtils,postProcessBeanFactory,setApplicationContext,getBean,containsBean,isSingleton,getAliases,getAopProxy"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/component/MinioComponent.java",
+    "summary": "MinioComponent — bucketExists, makeBucket, listBucketNames",
+    "tags": "java",
+    "routes": "",
+    "symbols": "MinioComponent,bucketExists,makeBucket,listBucketNames,listBuckets,removeBucket,listObjectNames,listObjects",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/component/MinioComponent.java MinioComponent — bucketExists, makeBucket, listBucketNames java MinioComponent,bucketExists,makeBucket,listBucketNames,listBuckets,removeBucket,listObjectNames,listObjects"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/controller/MinioController.java",
+    "summary": "MinioController — /delete, /download, /upload",
+    "tags": "controller,rest",
+    "routes": "/delete,/download,/upload",
+    "symbols": "MinioController,MinIOUpload,downloadFileServe,deleteFileServe",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/controller/MinioController.java MinioController — /delete, /download, /upload controller,rest /delete,/download,/upload MinioController,MinIOUpload,downloadFileServe,deleteFileServe"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/controller/RemoteController.java",
+    "summary": "RemoteController — /log, /remote",
+    "tags": "controller,rest",
+    "routes": "/log,/remote",
+    "symbols": "RemoteController,webIpuLogSave",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/controller/RemoteController.java RemoteController — /log, /remote controller,rest /log,/remote RemoteController,webIpuLogSave"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/controller/SsoController.java",
+    "summary": "SsoController — /hzsSso",
+    "tags": "controller,rest",
+    "routes": "/hzsSso",
+    "symbols": "SsoController,checkDemo,index,findRouteInfo,findRouteInfoForCurrent",
+    "shard": "controller",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/controller/SsoController.java SsoController — /hzsSso controller,rest /hzsSso SsoController,checkDemo,index,findRouteInfo,findRouteInfoForCurrent"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/contstant/SessionConstant.java",
+    "summary": "SessionConstant",
+    "tags": "java",
+    "routes": "",
+    "symbols": "SessionConstant",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/contstant/SessionConstant.java SessionConstant java SessionConstant"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/dao/master/RouteDao.java",
+    "summary": "RouteDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "RouteDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/dao/master/RouteDao.java RouteDao dao RouteDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/dao/master/TableDao.java",
+    "summary": "TableDao",
+    "tags": "dao",
+    "routes": "",
+    "symbols": "TableDao",
+    "shard": "dao",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/dao/master/TableDao.java TableDao dao TableDao"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/filter/FilterConfig.java",
+    "summary": "FilterConfig — SessionFilter, sessionFilterRegistration",
+    "tags": "config",
+    "routes": "",
+    "symbols": "FilterConfig,SessionFilter,sessionFilterRegistration",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/filter/FilterConfig.java FilterConfig — SessionFilter, sessionFilterRegistration config FilterConfig,SessionFilter,sessionFilterRegistration"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/filter/SessionFilter.java",
+    "summary": "SessionFilter — doFilter, destroy, init",
+    "tags": "java",
+    "routes": "",
+    "symbols": "SessionFilter,doFilter,destroy,init",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/filter/SessionFilter.java SessionFilter — doFilter, destroy, init java SessionFilter,doFilter,destroy,init"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/interceptor/UserSsoInterceptor.java",
+    "summary": "UserSsoInterceptor — preHandle",
+    "tags": "java",
+    "routes": "",
+    "symbols": "UserSsoInterceptor,preHandle",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/interceptor/UserSsoInterceptor.java UserSsoInterceptor — preHandle java UserSsoInterceptor,preHandle"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IHzsSsoService.java",
+    "summary": "IHzsSsoService — verifyToken",
+    "tags": "service",
+    "routes": "",
+    "symbols": "IHzsSsoService,verifyToken",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/IHzsSsoService.java IHzsSsoService — verifyToken service IHzsSsoService,verifyToken"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IMinioService.java",
+    "summary": "IMinioService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "IMinioService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/IMinioService.java IMinioService service IMinioService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IRemoteService.java",
+    "summary": "IRemoteService — webIpuLogSave, ssoCheck",
+    "tags": "service",
+    "routes": "",
+    "symbols": "IRemoteService,webIpuLogSave,ssoCheck",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/IRemoteService.java IRemoteService — webIpuLogSave, ssoCheck service IRemoteService,webIpuLogSave,ssoCheck"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/IRouteService.java",
+    "summary": "IRouteService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "IRouteService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/IRouteService.java IRouteService service IRouteService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/ITableService.java",
+    "summary": "ITableService",
+    "tags": "service",
+    "routes": "",
+    "symbols": "ITableService",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/ITableService.java ITableService service ITableService"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/HzsSsoServiceImpl.java",
+    "summary": "HzsSsoServiceImpl — verifyToken",
+    "tags": "service",
+    "routes": "",
+    "symbols": "HzsSsoServiceImpl,verifyToken",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/HzsSsoServiceImpl.java HzsSsoServiceImpl — verifyToken service HzsSsoServiceImpl,verifyToken"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/MinioServiceImpl.java",
+    "summary": "MinioServiceImpl — minIOUpload, minIODownload, minIODelete",
+    "tags": "service",
+    "routes": "",
+    "symbols": "MinioServiceImpl,minIOUpload,minIODownload,minIODelete",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/MinioServiceImpl.java MinioServiceImpl — minIOUpload, minIODownload, minIODelete service MinioServiceImpl,minIOUpload,minIODownload,minIODelete"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/RemoteServiceImpl.java",
+    "summary": "RemoteServiceImpl — webIpuLogSave, ssoCheck",
+    "tags": "service",
+    "routes": "",
+    "symbols": "RemoteServiceImpl,webIpuLogSave,ssoCheck",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/RemoteServiceImpl.java RemoteServiceImpl — webIpuLogSave, ssoCheck service RemoteServiceImpl,webIpuLogSave,ssoCheck"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/RouteServiceImpl.java",
+    "summary": "RouteServiceImpl — findRouteInfo, findRouteInfoForCurrent",
+    "tags": "service",
+    "routes": "",
+    "symbols": "RouteServiceImpl,findRouteInfo,findRouteInfoForCurrent",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/RouteServiceImpl.java RouteServiceImpl — findRouteInfo, findRouteInfoForCurrent service RouteServiceImpl,findRouteInfo,findRouteInfoForCurrent"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/TableServiceImpl.java",
+    "summary": "TableServiceImpl — findTableExits",
+    "tags": "service",
+    "routes": "",
+    "symbols": "TableServiceImpl,findTableExits",
+    "shard": "service",
+    "searchText": "bisp-sv/src/main/java/com/bisp/cmcc/service/impl/TableServiceImpl.java TableServiceImpl — findTableExits service TableServiceImpl,findTableExits"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/common/config/CorsConfig.java",
+    "summary": "CorsConfig — corsConfigurer, addCorsMappings",
+    "tags": "config",
+    "routes": "",
+    "symbols": "CorsConfig,corsConfigurer,addCorsMappings",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/common/config/CorsConfig.java CorsConfig — corsConfigurer, addCorsMappings config CorsConfig,corsConfigurer,addCorsMappings"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/common/config/InterceptorConfig.java",
+    "summary": "InterceptorConfig — addInterceptors",
+    "tags": "config",
+    "routes": "",
+    "symbols": "InterceptorConfig,addInterceptors",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/common/config/InterceptorConfig.java InterceptorConfig — addInterceptors config InterceptorConfig,addInterceptors"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/common/config/MasterDataSourceConfig.java",
+    "summary": "MasterDataSourceConfig — masterDataSource, masterTransactionManager, masterSqlSessionFactory",
+    "tags": "config",
+    "routes": "",
+    "symbols": "MasterDataSourceConfig,masterDataSource,masterTransactionManager,masterSqlSessionFactory",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/common/config/MasterDataSourceConfig.java MasterDataSourceConfig — masterDataSource, masterTransactionManager, masterSqlSessionFactory config MasterDataSourceConfig,masterDataSource,masterTransactionManager,masterSqlSessionFactory"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/common/config/MinIOConfig.java",
+    "summary": "MinIOConfig — getEndpoint, setEndpoint, getAccessKey",
+    "tags": "config",
+    "routes": "",
+    "symbols": "MinIOConfig,getEndpoint,setEndpoint,getAccessKey,setAccessKey,getSecretKey,setSecretKey,getMinioClient",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/common/config/MinIOConfig.java MinIOConfig — getEndpoint, setEndpoint, getAccessKey config MinIOConfig,getEndpoint,setEndpoint,getAccessKey,setAccessKey,getSecretKey,setSecretKey,getMinioClient"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/common/config/SlaveDataSourceConfig.java",
+    "summary": "SlaveDataSourceConfig",
+    "tags": "config",
+    "routes": "",
+    "symbols": "SlaveDataSourceConfig",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/common/config/SlaveDataSourceConfig.java SlaveDataSourceConfig config SlaveDataSourceConfig"
+  },
+  {
+    "path": "bisp-sv/src/main/java/com/bisp/common/util/ObjUtil.java",
+    "summary": "ObjUtil — getObjValue, getObjInt, getObjLong",
+    "tags": "java",
+    "routes": "",
+    "symbols": "ObjUtil,getObjValue,getObjInt,getObjLong,formatMoney,add,subtract,multiply",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/main/java/com/bisp/common/util/ObjUtil.java ObjUtil — getObjValue, getObjInt, getObjLong java ObjUtil,getObjValue,getObjInt,getObjLong,formatMoney,add,subtract,multiply"
+  },
+  {
+    "path": "bisp-sv/src/main/resources/mapper/master/DailyReportDao.xml",
+    "summary": "DailyReportDao — getTotalReportsByDept, getReportedSumNum, getReportedSum",
+    "tags": "mapper,xml,sql",
+    "routes": "",
+    "symbols": "getTotalReportsByDept,getReportedSumNum,getReportedSum,getReportedSumByDept,getReportedSumNumByDept,getUnreportedDates,getUnreportedDatesNum",
+    "shard": "mapper",
+    "searchText": "bisp-sv/src/main/resources/mapper/master/DailyReportDao.xml DailyReportDao — getTotalReportsByDept, getReportedSumNum, getReportedSum mapper,xml,sql getTotalReportsByDept,getReportedSumNum,getReportedSum,getReportedSumByDept,getReportedSumNumByDept,getUnreportedDates,getUnreportedDatesNum"
+  },
+  {
+    "path": "bisp-sv/src/main/resources/mapper/master/DailyWorkDetailDao.xml",
+    "summary": "DailyWorkDetailDao — queryReport, queryReportTotal",
+    "tags": "mapper,xml,sql",
+    "routes": "",
+    "symbols": "queryReport,queryReportTotal",
+    "shard": "mapper",
+    "searchText": "bisp-sv/src/main/resources/mapper/master/DailyWorkDetailDao.xml DailyWorkDetailDao — queryReport, queryReportTotal mapper,xml,sql queryReport,queryReportTotal"
+  },
+  {
+    "path": "bisp-sv/src/main/resources/mapper/master/EmployeeDao.xml",
+    "summary": "EmployeeDao — getEmpByDeptAndDate, getEmpByDate",
+    "tags": "mapper,xml,sql",
+    "routes": "",
+    "symbols": "getEmpByDeptAndDate,getEmpByDate",
+    "shard": "mapper",
+    "searchText": "bisp-sv/src/main/resources/mapper/master/EmployeeDao.xml EmployeeDao — getEmpByDeptAndDate, getEmpByDate mapper,xml,sql getEmpByDeptAndDate,getEmpByDate"
+  },
+  {
+    "path": "bisp-sv/src/main/resources/mapper/master/EmployeeLeaveDao.xml",
+    "summary": "EmployeeLeaveDao — getLeaveRecordsByNtNumberAndDateRange",
+    "tags": "mapper,xml,sql",
+    "routes": "",
+    "symbols": "getLeaveRecordsByNtNumberAndDateRange",
+    "shard": "mapper",
+    "searchText": "bisp-sv/src/main/resources/mapper/master/EmployeeLeaveDao.xml EmployeeLeaveDao — getLeaveRecordsByNtNumberAndDateRange mapper,xml,sql getLeaveRecordsByNtNumberAndDateRange"
+  },
+  {
+    "path": "bisp-sv/src/main/resources/mapper/master/MonthlyReportDao.xml",
+    "summary": "MonthlyReportDao — updateMonthlyReport",
+    "tags": "mapper,xml,sql",
+    "routes": "",
+    "symbols": "updateMonthlyReport",
+    "shard": "mapper",
+    "searchText": "bisp-sv/src/main/resources/mapper/master/MonthlyReportDao.xml MonthlyReportDao — updateMonthlyReport mapper,xml,sql updateMonthlyReport"
+  },
+  {
+    "path": "bisp-sv/src/test/java/TestPassWord.java",
+    "summary": "TestPassWord — validatePassword, fuzzifyName, main",
+    "tags": "java",
+    "routes": "",
+    "symbols": "TestPassWord,validatePassword,fuzzifyName,main",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/test/java/TestPassWord.java TestPassWord — validatePassword, fuzzifyName, main java TestPassWord,validatePassword,fuzzifyName,main"
+  },
+  {
+    "path": "bisp-sv/src/test/java/com/bisp/asiainfo/StringReverse.java",
+    "summary": "StringReverse — test, test1, test2",
+    "tags": "java",
+    "routes": "",
+    "symbols": "StringReverse,test,test1,test2,test3,test4",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/test/java/com/bisp/asiainfo/StringReverse.java StringReverse — test, test1, test2 java StringReverse,test,test1,test2,test3,test4"
+  },
+  {
+    "path": "bisp-sv/src/test/java/com/bisp/asiainfo/TestHoliday.java",
+    "summary": "TestHoliday — saveHolidayByYear, saveHoliday",
+    "tags": "java",
+    "routes": "",
+    "symbols": "TestHoliday,saveHolidayByYear,saveHoliday",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/test/java/com/bisp/asiainfo/TestHoliday.java TestHoliday — saveHolidayByYear, saveHoliday java TestHoliday,saveHolidayByYear,saveHoliday"
+  },
+  {
+    "path": "bisp-sv/src/test/java/com/bisp/asiainfo/TestMonthSum.java",
+    "summary": "TestMonthSum — test",
+    "tags": "java",
+    "routes": "",
+    "symbols": "TestMonthSum,test",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/test/java/com/bisp/asiainfo/TestMonthSum.java TestMonthSum — test java TestMonthSum,test"
+  },
+  {
+    "path": "bisp-sv/src/test/java/com/bisp/asiainfo/TestPwdMD5.java",
+    "summary": "TestPwdMD5 — md5Encrypt",
+    "tags": "java",
+    "routes": "",
+    "symbols": "TestPwdMD5,md5Encrypt",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/test/java/com/bisp/asiainfo/TestPwdMD5.java TestPwdMD5 — md5Encrypt java TestPwdMD5,md5Encrypt"
+  },
+  {
+    "path": "bisp-sv/src/test/java/com/bisp/asiainfo/passwordMD5.java",
+    "summary": "passwordMD5 — updatePasswords",
+    "tags": "java",
+    "routes": "",
+    "symbols": "passwordMD5,updatePasswords",
+    "shard": "frontend-misc",
+    "searchText": "bisp-sv/src/test/java/com/bisp/asiainfo/passwordMD5.java passwordMD5 — updatePasswords java passwordMD5,updatePasswords"
+  },
+  {
+    "path": "日报前端/.eslintrc.js",
+    "summary": ".eslintrc",
+    "tags": "js",
+    "routes": "",
+    "symbols": ".eslintrc",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/.eslintrc.js .eslintrc js .eslintrc"
+  },
+  {
+    "path": "日报前端/.prettierrc.js",
+    "summary": ".prettierrc",
+    "tags": "js",
+    "routes": "",
+    "symbols": ".prettierrc",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/.prettierrc.js .prettierrc js .prettierrc"
+  },
+  {
+    "path": "日报前端/src/App.vue",
+    "summary": "App",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "App",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/App.vue App vue App"
+  },
+  {
+    "path": "日报前端/src/api/login/index.ts",
+    "summary": "index — useLoginApi",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useLoginApi",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/api/login/index.ts index — useLoginApi ts useLoginApi"
+  },
+  {
+    "path": "日报前端/src/api/menu/index.ts",
+    "summary": "index — useMenuApi",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useMenuApi",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/api/menu/index.ts index — useMenuApi ts useMenuApi"
+  },
+  {
+    "path": "日报前端/src/api/report/index.ts",
+    "summary": "index — useReportApi",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useReportApi",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/api/report/index.ts index — useReportApi ts useReportApi"
+  },
+  {
+    "path": "日报前端/src/components/OpenClawChat.vue",
+    "summary": "OpenClawChat",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "OpenClawChat",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/components/OpenClawChat.vue OpenClawChat vue OpenClawChat"
+  },
+  {
+    "path": "日报前端/src/components/svgIcon/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/components/svgIcon/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/components/table/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/components/table/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/components/table/index2.vue",
+    "summary": "index2",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index2",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/components/table/index2.vue index2 vue index2"
+  },
+  {
+    "path": "日报前端/src/composables/useOpenClawChat.ts",
+    "summary": "useOpenClawChat — useOpenClawChat, usePanelDragResize",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useOpenClawChat,usePanelDragResize",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/composables/useOpenClawChat.ts useOpenClawChat — useOpenClawChat, usePanelDragResize ts useOpenClawChat,usePanelDragResize"
+  },
+  {
+    "path": "日报前端/src/directive/authDirective.ts",
+    "summary": "authDirective — authDirective",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "authDirective",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/directive/authDirective.ts authDirective — authDirective ts authDirective"
+  },
+  {
+    "path": "日报前端/src/directive/customDirective.ts",
+    "summary": "customDirective — wavesDirective, dragDirective",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "wavesDirective,dragDirective",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/directive/customDirective.ts customDirective — wavesDirective, dragDirective ts wavesDirective,dragDirective"
+  },
+  {
+    "path": "日报前端/src/directive/index.ts",
+    "summary": "index — directive",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "directive",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/directive/index.ts index — directive ts directive"
+  },
+  {
+    "path": "日报前端/src/i18n/index.ts",
+    "summary": "index — i18n",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "i18n",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/index.ts index — i18n ts i18n"
+  },
+  {
+    "path": "日报前端/src/i18n/lang/en.ts",
+    "summary": "en",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "en",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/lang/en.ts en ts en"
+  },
+  {
+    "path": "日报前端/src/i18n/lang/zh-cn.ts",
+    "summary": "zh-cn",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "zh-cn",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/lang/zh-cn.ts zh-cn ts zh-cn"
+  },
+  {
+    "path": "日报前端/src/i18n/lang/zh-tw.ts",
+    "summary": "zh-tw",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "zh-tw",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/lang/zh-tw.ts zh-tw ts zh-tw"
+  },
+  {
+    "path": "日报前端/src/i18n/pages/formI18n/en.ts",
+    "summary": "en",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "en",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/pages/formI18n/en.ts en ts en"
+  },
+  {
+    "path": "日报前端/src/i18n/pages/formI18n/zh-cn.ts",
+    "summary": "zh-cn",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "zh-cn",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/pages/formI18n/zh-cn.ts zh-cn ts zh-cn"
+  },
+  {
+    "path": "日报前端/src/i18n/pages/formI18n/zh-tw.ts",
+    "summary": "zh-tw",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "zh-tw",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/pages/formI18n/zh-tw.ts zh-tw ts zh-tw"
+  },
+  {
+    "path": "日报前端/src/i18n/pages/login/en.ts",
+    "summary": "en",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "en",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/pages/login/en.ts en ts en"
+  },
+  {
+    "path": "日报前端/src/i18n/pages/login/zh-cn.ts",
+    "summary": "zh-cn",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "zh-cn",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/pages/login/zh-cn.ts zh-cn ts zh-cn"
+  },
+  {
+    "path": "日报前端/src/i18n/pages/login/zh-tw.ts",
+    "summary": "zh-tw",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "zh-tw",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/i18n/pages/login/zh-tw.ts zh-tw ts zh-tw"
+  },
+  {
+    "path": "日报前端/src/layout/component/aside.vue",
+    "summary": "aside",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "aside",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/component/aside.vue aside vue aside"
+  },
+  {
+    "path": "日报前端/src/layout/component/columnsAside.vue",
+    "summary": "columnsAside",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "columnsAside",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/component/columnsAside.vue columnsAside vue columnsAside"
+  },
+  {
+    "path": "日报前端/src/layout/component/header.vue",
+    "summary": "header",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "header",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/component/header.vue header vue header"
+  },
+  {
+    "path": "日报前端/src/layout/component/main.vue",
+    "summary": "main",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "main",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/component/main.vue main vue main"
+  },
+  {
+    "path": "日报前端/src/layout/footer/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/footer/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/layout/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/layout/lockScreen/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/lockScreen/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/layout/logo/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/logo/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/layout/main/classic.vue",
+    "summary": "classic",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "classic",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/main/classic.vue classic vue classic"
+  },
+  {
+    "path": "日报前端/src/layout/main/columns.vue",
+    "summary": "columns",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "columns",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/main/columns.vue columns vue columns"
+  },
+  {
+    "path": "日报前端/src/layout/main/defaults.vue",
+    "summary": "defaults",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "defaults",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/main/defaults.vue defaults vue defaults"
+  },
+  {
+    "path": "日报前端/src/layout/main/transverse.vue",
+    "summary": "transverse",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "transverse",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/main/transverse.vue transverse vue transverse"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/tagsView/contextmenu.vue",
+    "summary": "contextmenu",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "contextmenu",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/tagsView/contextmenu.vue contextmenu vue contextmenu"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/tagsView/tagsView.vue",
+    "summary": "tagsView",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "tagsView",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/tagsView/tagsView.vue tagsView vue tagsView"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/breadcrumb.vue",
+    "summary": "breadcrumb",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "breadcrumb",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/breadcrumb.vue breadcrumb vue breadcrumb"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/closeFull.vue",
+    "summary": "closeFull",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "closeFull",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/closeFull.vue closeFull vue closeFull"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/search.vue",
+    "summary": "search",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "search",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/search.vue search vue search"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/setings.vue",
+    "summary": "setings",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "setings",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/setings.vue setings vue setings"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/user.vue",
+    "summary": "user",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "user",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/user.vue user vue user"
+  },
+  {
+    "path": "日报前端/src/layout/navBars/topBar/userNews.vue",
+    "summary": "userNews",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "userNews",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navBars/topBar/userNews.vue userNews vue userNews"
+  },
+  {
+    "path": "日报前端/src/layout/navMenu/horizontal.vue",
+    "summary": "horizontal",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "horizontal",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navMenu/horizontal.vue horizontal vue horizontal"
+  },
+  {
+    "path": "日报前端/src/layout/navMenu/subItem.vue",
+    "summary": "subItem",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "subItem",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navMenu/subItem.vue subItem vue subItem"
+  },
+  {
+    "path": "日报前端/src/layout/navMenu/vertical.vue",
+    "summary": "vertical",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "vertical",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/navMenu/vertical.vue vertical vue vertical"
+  },
+  {
+    "path": "日报前端/src/layout/routerView/iframes.vue",
+    "summary": "iframes",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "iframes",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/routerView/iframes.vue iframes vue iframes"
+  },
+  {
+    "path": "日报前端/src/layout/routerView/link.vue",
+    "summary": "link",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "link",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/routerView/link.vue link vue link"
+  },
+  {
+    "path": "日报前端/src/layout/routerView/parent.vue",
+    "summary": "parent",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "parent",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/layout/routerView/parent.vue parent vue parent"
+  },
+  {
+    "path": "日报前端/src/main.ts",
+    "summary": "main",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "main",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/main.ts main ts main"
+  },
+  {
+    "path": "日报前端/src/router/backEnd.ts",
+    "summary": "backEnd — initBackEndControlRoutes, setFilterMenuAndCacheTagsViewRoutes, setCacheTagsViewRoutes",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "initBackEndControlRoutes,setFilterMenuAndCacheTagsViewRoutes,setCacheTagsViewRoutes,setFilterRouteEnd,setAddRoute,getBackEndControlRoutes,setBackEndControlRefreshRoutes,backEndComponent",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/router/backEnd.ts backEnd — initBackEndControlRoutes, setFilterMenuAndCacheTagsViewRoutes, setCacheTagsViewRoutes ts initBackEndControlRoutes,setFilterMenuAndCacheTagsViewRoutes,setCacheTagsViewRoutes,setFilterRouteEnd,setAddRoute,getBackEndControlRoutes,setBackEndControlRefreshRoutes,backEndComponent"
+  },
+  {
+    "path": "日报前端/src/router/frontEnd.ts",
+    "summary": "frontEnd — initFrontEndControlRoutes, setAddRoute, frontEndsResetRoute",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "initFrontEndControlRoutes,setAddRoute,frontEndsResetRoute,setFilterRouteEnd,setFilterRoute,setCacheTagsViewRoutes,setFilterMenuAndCacheTagsViewRoutes,hasRoles",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/router/frontEnd.ts frontEnd — initFrontEndControlRoutes, setAddRoute, frontEndsResetRoute ts initFrontEndControlRoutes,setAddRoute,frontEndsResetRoute,setFilterRouteEnd,setFilterRoute,setCacheTagsViewRoutes,setFilterMenuAndCacheTagsViewRoutes,hasRoles"
+  },
+  {
+    "path": "日报前端/src/router/index.ts",
+    "summary": "index — formatFlatteningRoutes, formatTwoStageRoutes, router",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "formatFlatteningRoutes,formatTwoStageRoutes,router",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/router/index.ts index — formatFlatteningRoutes, formatTwoStageRoutes, router ts formatFlatteningRoutes,formatTwoStageRoutes,router"
+  },
+  {
+    "path": "日报前端/src/router/route.ts",
+    "summary": "route — notFoundAndNoPower",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "notFoundAndNoPower",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/router/route.ts route — notFoundAndNoPower ts notFoundAndNoPower"
+  },
+  {
+    "path": "日报前端/src/stores/index.ts",
+    "summary": "index",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/index.ts index ts index"
+  },
+  {
+    "path": "日报前端/src/stores/keepAliveNames.ts",
+    "summary": "keepAliveNames — useKeepALiveNames",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useKeepALiveNames",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/keepAliveNames.ts keepAliveNames — useKeepALiveNames ts useKeepALiveNames"
+  },
+  {
+    "path": "日报前端/src/stores/requestOldRoutes.ts",
+    "summary": "requestOldRoutes — useRequestOldRoutes",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useRequestOldRoutes",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/requestOldRoutes.ts requestOldRoutes — useRequestOldRoutes ts useRequestOldRoutes"
+  },
+  {
+    "path": "日报前端/src/stores/routesList.ts",
+    "summary": "routesList — useRoutesList",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useRoutesList",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/routesList.ts routesList — useRoutesList ts useRoutesList"
+  },
+  {
+    "path": "日报前端/src/stores/tagsViewRoutes.ts",
+    "summary": "tagsViewRoutes — useTagsViewRoutes",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useTagsViewRoutes",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/tagsViewRoutes.ts tagsViewRoutes — useTagsViewRoutes ts useTagsViewRoutes"
+  },
+  {
+    "path": "日报前端/src/stores/themeConfig.ts",
+    "summary": "themeConfig — useThemeConfig",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useThemeConfig",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/themeConfig.ts themeConfig — useThemeConfig ts useThemeConfig"
+  },
+  {
+    "path": "日报前端/src/stores/userInfo.ts",
+    "summary": "userInfo — useUserInfo",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useUserInfo",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/stores/userInfo.ts userInfo — useUserInfo ts useUserInfo"
+  },
+  {
+    "path": "日报前端/src/types/axios.d.ts",
+    "summary": "axios.d",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "axios.d",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/types/axios.d.ts axios.d ts axios.d"
+  },
+  {
+    "path": "日报前端/src/types/global.d.ts",
+    "summary": "global.d",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "global.d",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/types/global.d.ts global.d ts global.d"
+  },
+  {
+    "path": "日报前端/src/types/layout.d.ts",
+    "summary": "layout.d",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "layout.d",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/types/layout.d.ts layout.d ts layout.d"
+  },
+  {
+    "path": "日报前端/src/types/mitt.d.ts",
+    "summary": "mitt.d",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "mitt.d",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/types/mitt.d.ts mitt.d ts mitt.d"
+  },
+  {
+    "path": "日报前端/src/types/pinia.d.ts",
+    "summary": "pinia.d",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "pinia.d",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/types/pinia.d.ts pinia.d ts pinia.d"
+  },
+  {
+    "path": "日报前端/src/types/views.d.ts",
+    "summary": "views.d",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "views.d",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/types/views.d.ts views.d ts views.d"
+  },
+  {
+    "path": "日报前端/src/utils/arrayOperation.ts",
+    "summary": "arrayOperation — judementSameArr, isObjectValueEqual, removeDuplicate",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "judementSameArr,isObjectValueEqual,removeDuplicate",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/arrayOperation.ts arrayOperation — judementSameArr, isObjectValueEqual, removeDuplicate ts judementSameArr,isObjectValueEqual,removeDuplicate"
+  },
+  {
+    "path": "日报前端/src/utils/build.ts",
+    "summary": "build — buildConfig",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "buildConfig",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/build.ts build — buildConfig ts buildConfig"
+  },
+  {
+    "path": "日报前端/src/utils/commonFunction.ts",
+    "summary": "commonFunction",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "commonFunction",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/commonFunction.ts commonFunction ts commonFunction"
+  },
+  {
+    "path": "日报前端/src/utils/formatTime.ts",
+    "summary": "formatTime — formatDate, getWeek, formatPast",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "formatDate,getWeek,formatPast,isWithinSevenDaysFromToday,isDaysFromToday,getYestday,formatAxis,getMonthDay",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/formatTime.ts formatTime — formatDate, getWeek, formatPast ts formatDate,getWeek,formatPast,isWithinSevenDaysFromToday,isDaysFromToday,getYestday,formatAxis,getMonthDay"
+  },
+  {
+    "path": "日报前端/src/utils/loading.ts",
+    "summary": "loading — NextLoading",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "NextLoading",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/loading.ts loading — NextLoading ts NextLoading"
+  },
+  {
+    "path": "日报前端/src/utils/mitt.ts",
+    "summary": "mitt",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "mitt",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/mitt.ts mitt ts mitt"
+  },
+  {
+    "path": "日报前端/src/utils/openclawRibaoActions.ts",
+    "summary": "openclawRibaoActions — stripRibaoActionBlock, parseRibaoAction, parseStructuredNoticeFromText",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "stripRibaoActionBlock,parseRibaoAction,parseStructuredNoticeFromText,extractNoticeBody,draftNoticeFromNaturalLanguage,resolveNoticeDraftFromMessages,formatNoticeDraftPreview,resolvePublishNoticeFromAssistant",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/openclawRibaoActions.ts openclawRibaoActions — stripRibaoActionBlock, parseRibaoAction, parseStructuredNoticeFromText ts stripRibaoActionBlock,parseRibaoAction,parseStructuredNoticeFromText,extractNoticeBody,draftNoticeFromNaturalLanguage,resolveNoticeDraftFromMessages,formatNoticeDraftPreview,resolvePublishNoticeFromAssistant"
+  },
+  {
+    "path": "日报前端/src/utils/other.ts",
+    "summary": "other — elSvg, useTitle, setTagsViewNameI18n",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "elSvg,useTitle,setTagsViewNameI18n,deepClone,isMobile,handleEmpty,handleOpenLink,lazyImg",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/other.ts other — elSvg, useTitle, setTagsViewNameI18n ts elSvg,useTitle,setTagsViewNameI18n,deepClone,isMobile,handleEmpty,handleOpenLink,lazyImg"
+  },
+  {
+    "path": "日报前端/src/utils/request.ts",
+    "summary": "request",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "request",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/request.ts request ts request"
+  },
+  {
+    "path": "日报前端/src/utils/setFavicon.ts",
+    "summary": "setFavicon — applyAppFavicon",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "applyAppFavicon",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/setFavicon.ts setFavicon — applyAppFavicon ts applyAppFavicon"
+  },
+  {
+    "path": "日报前端/src/utils/setIconfont.ts",
+    "summary": "setIconfont — setCssCdn, setJsCdn",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "setCssCdn,setJsCdn",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/setIconfont.ts setIconfont — setCssCdn, setJsCdn ts setCssCdn,setJsCdn"
+  },
+  {
+    "path": "日报前端/src/utils/storage.ts",
+    "summary": "storage — Local, Session",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "Local,Session",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/storage.ts storage — Local, Session ts Local,Session"
+  },
+  {
+    "path": "日报前端/src/utils/theme.ts",
+    "summary": "theme — useChangeColor",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "useChangeColor",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/theme.ts theme — useChangeColor ts useChangeColor"
+  },
+  {
+    "path": "日报前端/src/utils/toolsValidate.ts",
+    "summary": "toolsValidate — verifyNumberPercentage, verifyNumberPercentageFloat, verifyNumberIntegerAndFloat",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "verifyNumberPercentage,verifyNumberPercentageFloat,verifyNumberIntegerAndFloat,verifiyNumberInteger,verifyCnAndSpace,verifyEnAndSpace,verifyAndSpace,verifyNumberComma",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/toolsValidate.ts toolsValidate — verifyNumberPercentage, verifyNumberPercentageFloat, verifyNumberIntegerAndFloat ts verifyNumberPercentage,verifyNumberPercentageFloat,verifyNumberIntegerAndFloat,verifiyNumberInteger,verifyCnAndSpace,verifyEnAndSpace,verifyAndSpace,verifyNumberComma"
+  },
+  {
+    "path": "日报前端/src/utils/watermark.ts",
+    "summary": "watermark",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "watermark",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/src/utils/watermark.ts watermark ts watermark"
+  },
+  {
+    "path": "日报前端/src/views/error/401.vue",
+    "summary": "401",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "401",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/error/401.vue 401 vue 401"
+  },
+  {
+    "path": "日报前端/src/views/error/404.vue",
+    "summary": "404",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "404",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/error/404.vue 404 vue 404"
+  },
+  {
+    "path": "日报前端/src/views/home/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/home/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/views/login/changePwd.vue",
+    "summary": "changePwd",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "changePwd",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/login/changePwd.vue changePwd vue changePwd"
+  },
+  {
+    "path": "日报前端/src/views/login/component/LoginCreatureScene.vue",
+    "summary": "LoginCreatureScene",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "LoginCreatureScene",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/login/component/LoginCreatureScene.vue LoginCreatureScene vue LoginCreatureScene"
+  },
+  {
+    "path": "日报前端/src/views/login/component/account.vue",
+    "summary": "account",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "account",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/login/component/account.vue account vue account"
+  },
+  {
+    "path": "日报前端/src/views/login/index.vue",
+    "summary": "index",
+    "tags": "vue",
+    "routes": "",
+    "symbols": "index",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/login/index.vue index vue index"
+  },
+  {
+    "path": "日报前端/src/views/make/tableDemo/reportsearch.vue",
+    "summary": "reportsearch",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "reportsearch",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/make/tableDemo/reportsearch.vue reportsearch vue,report reportsearch"
+  },
+  {
+    "path": "日报前端/src/views/report/LeaveHistoryComponent.vue",
+    "summary": "LeaveHistoryComponent",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "LeaveHistoryComponent",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/LeaveHistoryComponent.vue LeaveHistoryComponent vue,report LeaveHistoryComponent"
+  },
+  {
+    "path": "日报前端/src/views/report/apply.vue",
+    "summary": "apply",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "apply",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/apply.vue apply vue,report apply"
+  },
+  {
+    "path": "日报前端/src/views/report/approval.vue",
+    "summary": "approval",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "approval",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/approval.vue approval vue,report approval"
+  },
+  {
+    "path": "日报前端/src/views/report/audit.vue",
+    "summary": "audit",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "audit",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/audit.vue audit vue,report audit"
+  },
+  {
+    "path": "日报前端/src/views/report/feedback.vue",
+    "summary": "feedback",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "feedback",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/feedback.vue feedback vue,report feedback"
+  },
+  {
+    "path": "日报前端/src/views/report/history.vue",
+    "summary": "history",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "history",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/history.vue history vue,report history"
+  },
+  {
+    "path": "日报前端/src/views/report/jobmanage.vue",
+    "summary": "jobmanage",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "jobmanage",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/jobmanage.vue jobmanage vue,report jobmanage"
+  },
+  {
+    "path": "日报前端/src/views/report/leavehistory.vue",
+    "summary": "leavehistory",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "leavehistory",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/leavehistory.vue leavehistory vue,report leavehistory"
+  },
+  {
+    "path": "日报前端/src/views/report/list.vue",
+    "summary": "list",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "list",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/list.vue list vue,report list"
+  },
+  {
+    "path": "日报前端/src/views/report/notifications.vue",
+    "summary": "notifications",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "notifications",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/notifications.vue notifications vue,report notifications"
+  },
+  {
+    "path": "日报前端/src/views/report/personnelall.vue",
+    "summary": "personnelall",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "personnelall",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/personnelall.vue personnelall vue,report personnelall"
+  },
+  {
+    "path": "日报前端/src/views/report/personnelall2.vue",
+    "summary": "personnelall2",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "personnelall2",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/personnelall2.vue personnelall2 vue,report personnelall2"
+  },
+  {
+    "path": "日报前端/src/views/report/personnelmanage.vue",
+    "summary": "personnelmanage",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "personnelmanage",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/personnelmanage.vue personnelmanage vue,report personnelmanage"
+  },
+  {
+    "path": "日报前端/src/views/report/reimbursement.vue",
+    "summary": "reimbursement",
+    "tags": "vue,report",
+    "routes": "",
+    "symbols": "reimbursement",
+    "shard": "frontend-views",
+    "searchText": "日报前端/src/views/report/reimbursement.vue reimbursement vue,report reimbursement"
+  },
+  {
+    "path": "日报前端/vite.config.ts",
+    "summary": "vite.config",
+    "tags": "ts",
+    "routes": "",
+    "symbols": "vite.config",
+    "shard": "frontend-misc",
+    "searchText": "日报前端/vite.config.ts vite.config ts vite.config"
+  }
+]

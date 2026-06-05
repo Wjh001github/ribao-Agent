@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.bisp.asiainfo.dao.EmployeeDao">
+
+    <resultMap id="EmployeeResultMap" type="com.bisp.asiainfo.entity.Employee">
+        <id property="id" column="id"/>
+        <result property="name" column="name"/>
+        <result property="jobNumber" column="job_number"/>
+        <result property="ntNumber" column="nt_number"/>
+        <result property="phone" column="phone"/>
+        <result property="postId" column="post_id"/>
+        <result property="reviewerId" column="reviewer_id"/>
+        <result property="status" column="status"/>
+        <result property="pwd" column="pwd" javaType="String" jdbcType="VARCHAR"/>
+    </resultMap>
+
+
+    <select id="getEmpByDeptAndDate" resultMap="EmployeeResultMap">
+        select e.*
+        from employee_info e
+        JOIN department_position_info dp ON e.post_id = dp.id
+        WHERE dp.post = #{deptName} and e.status = 1 and
+                e.id not in (
+                select el.employee_id
+                from employee_leave el
+                where #{date} between el.start_date and el.end_date
+            )
+    </select>
+
+
+    <select id="getEmpByDate" resultMap="EmployeeResultMap">
+        select e.*
+        from employee_info e
+        WHERE e.status = 1 and
+                e.id not in (
+                select el.employee_id
+                from employee_leave el
+                where #{date} between el.start_date and el.end_date
+            )
+    </select>
+
+</mapper>

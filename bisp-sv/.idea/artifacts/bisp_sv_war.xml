@@ -1,0 +1,14 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="bisp-sv:war">
+    <output-path>$PROJECT_DIR$/target</output-path>
+    <properties id="maven-jee-properties">
+      <options>
+        <module>bisp-sv</module>
+        <packaging>war</packaging>
+      </options>
+    </properties>
+    <root id="archive" name="bisp-sv.war">
+      <element id="artifact" artifact-name="bisp-sv:war exploded" />
+    </root>
+  </artifact>
+</component>
